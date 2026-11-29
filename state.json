@@ -75,7 +75,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "SUI/USDT": {
       "system": "MAIN",
@@ -116,7 +116,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "SOL/USDT": {
       "system": "MAIN",
@@ -157,7 +157,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795888538.750353,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -198,7 +198,7 @@
       },
       "tp1_hit": true,
       "created_at": 1795917349.3182838,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "HYPE/USDT": {
       "system": "MAIN",
@@ -239,58 +239,10 @@
       },
       "tp1_hit": false,
       "created_at": 1795940738.365007,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     }
   },
   "active_moon": {
-    "SEI/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "SEI/USDT:USDT",
-      "inst_id": "SEI-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 72,
-      "tags": [
-        "🚀 強勢箱體突破",
-        "🔥 異常爆量 (3.7x)",
-        "🐳 持倉暴增 OI +9.0%",
-        "🔥 負費率空軍燃料 (-0.020%)"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-11-26 19:55:57",
-      "current_price": 0.03664,
-      "entry": 0.03664,
-      "sl": 0.035357599999999996,
-      "sl_pct": 3.5000000000000004,
-      "tp1": 0.04213599999999999,
-      "tp2": 0.049464,
-      "tp3": 0.065952,
-      "leverage": 10,
-      "margin_usdt": 15.0,
-      "notional_usdt": 150.0,
-      "est_loss_sl": 5.400000000000001,
-      "est_profit_tp1": 22.35,
-      "est_profit_tp2": 52.35,
-      "est_jackpot_u": 82.35,
-      "rr_max": 5.5,
-      "breakdown": {
-        "吸籌壓縮": "20/30",
-        "量能核爆": "20/25 (3.7x)",
-        "異常增倉": "18/25 (1H:+4.9% / 3H:+9.0%)",
-        "軋空燃料": "14/20 (費率:-0.0199%)"
-      },
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
-      "peak_price": 0.03664,
-      "created_at": 1795694144.941677,
-      "last_checked_ms": 1795953000000
-    },
     "ZHONGJI/USDT:USDT": {
       "system": "MOONSHOT",
       "symbol": "ZHONGJI/USDT:USDT",
@@ -336,7 +288,7 @@
       "realized_u": 6.75,
       "peak_price": 69.28,
       "created_at": 1795743946.0899067,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -383,7 +335,7 @@
       "realized_u": 5.4,
       "peak_price": 12.8,
       "created_at": 1795746346.8008254,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -431,7 +383,7 @@
       "realized_u": 0.0,
       "peak_price": 104.56,
       "created_at": 1795747548.2818558,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "YB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -479,7 +431,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06004,
       "created_at": 1795757736.6220305,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "NIGHT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -526,7 +478,7 @@
       "realized_u": 0.0,
       "peak_price": 0.052515,
       "created_at": 1795858854.5268445,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     },
     "LDO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -573,7 +525,7 @@
       "realized_u": 0.0,
       "peak_price": 0.2428,
       "created_at": 1795952139.426405,
-      "last_checked_ms": 1795953000000
+      "last_checked_ms": 1795953300000
     }
   },
   "last_heartbeat": 0,
