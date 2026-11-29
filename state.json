@@ -201,7 +201,7 @@
       },
       "tp1_hit": true,
       "created_at": 1795917349.3182838,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "HYPE/USDT": {
       "system": "MAIN",
@@ -338,7 +338,7 @@
       "realized_u": 5.4,
       "peak_price": 12.8,
       "created_at": 1795746346.8008254,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -434,7 +434,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06004,
       "created_at": 1795757736.6220305,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "NIGHT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -481,7 +481,7 @@
       "realized_u": 0.0,
       "peak_price": 0.052515,
       "created_at": 1795858854.5268445,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "LDO/USDT:USDT": {
       "system": "MOONSHOT",
