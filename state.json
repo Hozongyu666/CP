@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_SENT/USDT:USDT": {
-      "last_ts": 1795830944.3790429
-    },
     "MOON_NIGHT/USDT:USDT": {
       "last_ts": 1795858854.5268445
     },
@@ -27,6 +24,9 @@
     },
     "MOON_NES/USDT:USDT": {
       "last_ts": 1795908935.456163
+    },
+    "MAIN_NEAR/USDT": {
+      "last_ts": 1795917349.3182838
     }
   },
   "active_main": {
@@ -69,7 +69,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "SUI/USDT": {
       "system": "MAIN",
@@ -110,7 +110,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "SOL/USDT": {
       "system": "MAIN",
@@ -151,7 +151,48 @@
       },
       "tp1_hit": false,
       "created_at": 1795888538.750353,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
+    },
+    "NEAR/USDT": {
+      "system": "MAIN",
+      "symbol": "NEAR/USDT",
+      "timeframe": "1h",
+      "side": "SHORT",
+      "matched_tfs": [
+        "4h順風",
+        "1h進場"
+      ],
+      "score": 89,
+      "tags": [
+        "🎯 反彈確認轉空"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-11-29 09:55:55",
+      "current_price": 2.946,
+      "entry": 2.946,
+      "sl": 2.9940666609941906,
+      "sl_pct": 1.6315906651116916,
+      "tp1": 2.8739000085087145,
+      "tp1_pct": 2.447385997667537,
+      "tp2": 2.821026681415105,
+      "tp2_pct": 4.242135729290398,
+      "leverage": 5,
+      "margin_usdt": 23.9,
+      "notional_usdt": 119.5,
+      "est_loss_sl": 2.0692508448084714,
+      "est_profit_tp1": 2.805126267212707,
+      "est_profit_tp2": 4.949852196502025,
+      "rr_tp1": 1.5,
+      "rr_tp2": 2.6,
+      "breakdown": {
+        "4H+1H空頭": "30/30",
+        "順風形態": "26/32",
+        "量能確認": "18/18",
+        "大盤/RSI": "15/20"
+      },
+      "tp1_hit": false,
+      "created_at": 1795917349.3182838,
+      "last_checked_ms": 1795917349318
     }
   },
   "active_moon": {
@@ -201,7 +242,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03664,
       "created_at": 1795694144.941677,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "ZHONGJI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -248,7 +289,7 @@
       "realized_u": 6.75,
       "peak_price": 69.28,
       "created_at": 1795743946.0899067,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -295,7 +336,7 @@
       "realized_u": 0.0,
       "peak_price": 12.8,
       "created_at": 1795746346.8008254,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -343,7 +384,7 @@
       "realized_u": 0.0,
       "peak_price": 104.56,
       "created_at": 1795747548.2818558,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "YB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -391,7 +432,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06004,
       "created_at": 1795757736.6220305,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "NIGHT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -438,7 +479,7 @@
       "realized_u": 0.0,
       "peak_price": 0.052515,
       "created_at": 1795858854.5268445,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "LAB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -485,7 +526,7 @@
       "realized_u": 5.4,
       "peak_price": 0.03311,
       "created_at": 1795864856.9466598,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     },
     "GRVT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -532,7 +573,7 @@
       "realized_u": 0.0,
       "peak_price": 0.14079,
       "created_at": 1795890657.8443577,
-      "last_checked_ms": 1795917000000
+      "last_checked_ms": 1795917300000
     }
   },
   "last_heartbeat": 0,
@@ -549,7 +590,7 @@
   },
   "daily_stats": {
     "date": "2026-11-29",
-    "main_sent": 1,
+    "main_sent": 2,
     "moon_sent": 2,
     "wins": 0,
     "losses": 3,
