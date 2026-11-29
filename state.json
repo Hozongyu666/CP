@@ -78,7 +78,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "SUI/USDT": {
       "system": "MAIN",
@@ -119,7 +119,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "SOL/USDT": {
       "system": "MAIN",
@@ -160,7 +160,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795888538.750353,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -242,7 +242,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795940738.365007,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     }
   },
   "active_moon": {
@@ -291,7 +291,7 @@
       "realized_u": 6.75,
       "peak_price": 69.28,
       "created_at": 1795743946.0899067,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -386,7 +386,7 @@
       "realized_u": 0.0,
       "peak_price": 104.56,
       "created_at": 1795747548.2818558,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "YB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -528,7 +528,7 @@
       "realized_u": 0.0,
       "peak_price": 0.2428,
       "created_at": 1795952139.426405,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     },
     "CASHCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -575,7 +575,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0474,
       "created_at": 1795954255.9064684,
-      "last_checked_ms": 1795954500000
+      "last_checked_ms": 1795954800000
     }
   },
   "last_heartbeat": 0,
