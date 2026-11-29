@@ -27,6 +27,9 @@
     },
     "MAIN_NEAR/USDT": {
       "last_ts": 1795917349.3182838
+    },
+    "MOON_PEOPLE/USDT:USDT": {
+      "last_ts": 1795920937.9522333
     }
   },
   "active_main": {
@@ -69,7 +72,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "SUI/USDT": {
       "system": "MAIN",
@@ -110,7 +113,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "SOL/USDT": {
       "system": "MAIN",
@@ -151,7 +154,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795888538.750353,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -192,7 +195,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795917349.3182838,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     }
   },
   "active_moon": {
@@ -242,7 +245,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03664,
       "created_at": 1795694144.941677,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "ZHONGJI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -289,7 +292,7 @@
       "realized_u": 6.75,
       "peak_price": 69.28,
       "created_at": 1795743946.0899067,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -336,7 +339,7 @@
       "realized_u": 5.4,
       "peak_price": 12.8,
       "created_at": 1795746346.8008254,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -384,7 +387,7 @@
       "realized_u": 0.0,
       "peak_price": 104.56,
       "created_at": 1795747548.2818558,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "YB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -432,7 +435,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06004,
       "created_at": 1795757736.6220305,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "NIGHT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -479,7 +482,7 @@
       "realized_u": 0.0,
       "peak_price": 0.052515,
       "created_at": 1795858854.5268445,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "LAB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -526,7 +529,7 @@
       "realized_u": 5.4,
       "peak_price": 0.03311,
       "created_at": 1795864856.9466598,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
     },
     "GRVT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -573,7 +576,55 @@
       "realized_u": 0.0,
       "peak_price": 0.14079,
       "created_at": 1795890657.8443577,
-      "last_checked_ms": 1795920600000
+      "last_checked_ms": 1795920900000
+    },
+    "PEOPLE/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "PEOPLE/USDT:USDT",
+      "inst_id": "PEOPLE-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 84,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (8.7x)",
+        "🐋 主力狂開倉 OI +19.1%",
+        "🔥 負費率空軍燃料 (-0.030%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-11-29 10:55:50",
+      "current_price": 0.005116,
+      "entry": 0.005116,
+      "sl": 0.0047323,
+      "sl_pct": 7.5,
+      "tp1": 0.0058834,
+      "tp2": 0.006906600000000001,
+      "tp3": 0.0092088,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 9.12,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (8.7x)",
+        "異常增倉": "25/25 (1H:+8.5% / 3H:+19.1%)",
+        "軋空燃料": "14/20 (費率:-0.0300%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.005116,
+      "created_at": 1795920937.9522333,
+      "last_checked_ms": 1795920937952
     }
   },
   "last_heartbeat": 0,
@@ -591,7 +642,7 @@
   "daily_stats": {
     "date": "2026-11-29",
     "main_sent": 2,
-    "moon_sent": 2,
+    "moon_sent": 3,
     "wins": 0,
     "losses": 3,
     "net_pnl_u": -24.77
