@@ -4,9 +4,6 @@
     "MAIN_NEAR/USDT": {
       "last_ts": 1795989048.548712
     },
-    "MOON_SPACE/USDT:USDT": {
-      "last_ts": 1795963845.3780863
-    },
     "MOON_ROBO/USDT:USDT": {
       "last_ts": 1795966853.5974982
     },
@@ -81,7 +78,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795988139.1876223,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -122,7 +119,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795989048.548712,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     }
   },
   "active_moon": {
@@ -171,7 +168,7 @@
       "realized_u": 0.0,
       "peak_price": 121.67,
       "created_at": 1795956049.0906491,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     },
     "SPACE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -218,7 +215,7 @@
       "realized_u": 0.0,
       "peak_price": 0.005054,
       "created_at": 1795963845.3780863,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -266,7 +263,7 @@
       "realized_u": 0.0,
       "peak_price": 120.0,
       "created_at": 1796007048.94108,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     },
     "ENSO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -314,7 +311,7 @@
       "realized_u": 0.0,
       "peak_price": 0.373,
       "created_at": 1796042451.8578918,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -361,7 +358,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07607,
       "created_at": 1796043345.0609841,
-      "last_checked_ms": 1796049900000
+      "last_checked_ms": 1796050200000
     },
     "IREN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -408,7 +405,7 @@
       "realized_u": 0.0,
       "peak_price": 15.43,
       "created_at": 1796049955.3812535,
-      "last_checked_ms": 1796049955381
+      "last_checked_ms": 1796050200000
     }
   },
   "last_heartbeat": 0,
