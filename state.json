@@ -36,47 +36,6 @@
     }
   },
   "active_main": {
-    "SUI/USDT": {
-      "system": "MAIN",
-      "symbol": "SUI/USDT",
-      "timeframe": "1h",
-      "side": "SHORT",
-      "matched_tfs": [
-        "4h順風",
-        "1h進場"
-      ],
-      "score": 91,
-      "tags": [
-        "💥 壓縮放量跌破"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-11-28 21:51:04",
-      "current_price": 0.6581,
-      "entry": 0.6581,
-      "sl": 0.6754278337484028,
-      "sl_pct": 2.6330092308771835,
-      "tp1": 0.632108249377396,
-      "tp1_pct": 3.9495138463157664,
-      "tp2": 0.6130476322541529,
-      "tp2_pct": 6.84582400028067,
-      "leverage": 4,
-      "margin_usdt": 18.5,
-      "notional_usdt": 74.0,
-      "est_loss_sl": 2.0224268308491156,
-      "est_profit_tp1": 2.8486402462736673,
-      "est_profit_tp2": 4.9919097602076965,
-      "rr_tp1": 1.5,
-      "rr_tp2": 2.6,
-      "breakdown": {
-        "4H+1H空頭": "30/30",
-        "順風形態": "32/32",
-        "量能確認": "18/18",
-        "大盤/RSI": "11/20"
-      },
-      "tp1_hit": false,
-      "created_at": 1795873857.6701114,
-      "last_checked_ms": 1796046600000
-    },
     "XRP/USDT": {
       "system": "MAIN",
       "symbol": "XRP/USDT",
@@ -116,7 +75,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795988139.1876223,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -157,7 +116,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795989048.548712,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     }
   },
   "active_moon": {
@@ -206,7 +165,7 @@
       "realized_u": 0.0,
       "peak_price": 121.67,
       "created_at": 1795956049.0906491,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     },
     "SPACE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -253,7 +212,7 @@
       "realized_u": 0.0,
       "peak_price": 0.005054,
       "created_at": 1795963845.3780863,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -301,7 +260,7 @@
       "realized_u": 0.0,
       "peak_price": 120.0,
       "created_at": 1796007048.94108,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     },
     "ENSO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -349,7 +308,7 @@
       "realized_u": 0.0,
       "peak_price": 0.373,
       "created_at": 1796042451.8578918,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -396,7 +355,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07607,
       "created_at": 1796043345.0609841,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     },
     "ESP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -443,7 +402,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07695,
       "created_at": 1796045457.5030909,
-      "last_checked_ms": 1796046600000
+      "last_checked_ms": 1796046900000
     }
   },
   "last_heartbeat": 0,
