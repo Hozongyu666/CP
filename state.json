@@ -4,9 +4,6 @@
     "MAIN_NEAR/USDT": {
       "last_ts": 1795989048.548712
     },
-    "MOON_PEOPLE/USDT:USDT": {
-      "last_ts": 1795920937.9522333
-    },
     "MOON_RAVE/USDT:USDT": {
       "last_ts": 1795926660.0540257
     },
@@ -78,7 +75,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795873857.6701114,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "XRP/USDT": {
       "system": "MAIN",
@@ -119,7 +116,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795988139.1876223,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -160,7 +157,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795989048.548712,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     }
   },
   "active_moon": {
@@ -210,7 +207,7 @@
       "realized_u": 5.4,
       "peak_price": 0.06004,
       "created_at": 1795757736.6220305,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "NIGHT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -257,7 +254,7 @@
       "realized_u": 0.0,
       "peak_price": 0.052515,
       "created_at": 1795858854.5268445,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "CASHCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -304,7 +301,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0474,
       "created_at": 1795954255.9064684,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "SKHY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -351,7 +348,7 @@
       "realized_u": 0.0,
       "peak_price": 121.67,
       "created_at": 1795956049.0906491,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "SPACE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -398,7 +395,7 @@
       "realized_u": 0.0,
       "peak_price": 0.005054,
       "created_at": 1795963845.3780863,
-      "last_checked_ms": 1796007000000
+      "last_checked_ms": 1796007300000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -446,7 +443,7 @@
       "realized_u": 0.0,
       "peak_price": 120.0,
       "created_at": 1796007048.94108,
-      "last_checked_ms": 1796007048941
+      "last_checked_ms": 1796007300000
     }
   },
   "last_heartbeat": 0,
