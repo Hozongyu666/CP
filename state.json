@@ -36,6 +36,9 @@
     },
     "MOON_SKY/USDT:USDT": {
       "last_ts": 1796049065.798252
+    },
+    "MOON_IREN/USDT:USDT": {
+      "last_ts": 1796049955.3812535
     }
   },
   "active_main": {
@@ -78,7 +81,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795988139.1876223,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -119,7 +122,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795989048.548712,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     }
   },
   "active_moon": {
@@ -168,7 +171,7 @@
       "realized_u": 0.0,
       "peak_price": 121.67,
       "created_at": 1795956049.0906491,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     },
     "SPACE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -215,7 +218,7 @@
       "realized_u": 0.0,
       "peak_price": 0.005054,
       "created_at": 1795963845.3780863,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -263,7 +266,7 @@
       "realized_u": 0.0,
       "peak_price": 120.0,
       "created_at": 1796007048.94108,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     },
     "ENSO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -311,7 +314,7 @@
       "realized_u": 0.0,
       "peak_price": 0.373,
       "created_at": 1796042451.8578918,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -358,54 +361,54 @@
       "realized_u": 0.0,
       "peak_price": 0.07607,
       "created_at": 1796043345.0609841,
-      "last_checked_ms": 1796049600000
+      "last_checked_ms": 1796049900000
     },
-    "SKY/USDT:USDT": {
+    "IREN/USDT:USDT": {
       "system": "MOONSHOT",
-      "symbol": "SKY/USDT:USDT",
-      "inst_id": "SKY-USDT-SWAP",
+      "symbol": "IREN/USDT:USDT",
+      "inst_id": "IREN-USDT-SWAP",
       "timeframe": "1h暴漲起爆",
       "side": "LONG",
       "matched_tfs": [
         "1h"
       ],
-      "score": 79,
+      "score": 76,
       "tags": [
-        "🌀 底部極致吸籌壓縮",
-        "💣 核爆級巨量 (10.8x)",
-        "🔥 負費率空軍燃料 (-0.032%)"
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (16.0x)",
+        "🐋 主力狂開倉 OI +16.6%"
       ],
       "history_note": "",
-      "signal_time_tw": "2026-11-30 22:31:16",
-      "current_price": 0.05175,
-      "entry": 0.05175,
-      "sl": 0.048875840000000004,
-      "sl_pct": 5.553932367149747,
-      "tp1": 0.05951249999999999,
-      "tp2": 0.06986250000000001,
-      "tp3": 0.09315,
+      "signal_time_tw": "2026-11-30 22:46:06",
+      "current_price": 15.43,
+      "entry": 15.43,
+      "sl": 14.27275,
+      "sl_pct": 7.5,
+      "tp1": 17.7445,
+      "tp2": 20.8305,
+      "tp3": 27.774,
       "leverage": 8,
       "margin_usdt": 15.0,
       "notional_usdt": 120.0,
-      "est_loss_sl": 6.784718840579695,
+      "est_loss_sl": 9.12,
       "est_profit_tp1": 17.88,
       "est_profit_tp2": 41.88,
       "est_jackpot_u": 65.88,
       "rr_max": 4.4,
       "breakdown": {
-        "吸籌壓縮": "30/30",
-        "量能核爆": "25/25 (10.8x)",
-        "異常增倉": "10/25 (1H:+3.1% / 3H:+3.8%)",
-        "軋空燃料": "14/20 (費率:-0.0324%)"
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (16.0x)",
+        "異常增倉": "25/25 (1H:+4.5% / 3H:+16.6%)",
+        "軋空燃料": "6/20 (費率:+0.0000%)"
       },
       "tp1_hit": false,
       "tp2_hit": false,
       "tp3_hit": false,
       "rem_ratio": 1.0,
       "realized_u": 0.0,
-      "peak_price": 0.05175,
-      "created_at": 1796049065.798252,
-      "last_checked_ms": 1796049600000
+      "peak_price": 15.43,
+      "created_at": 1796049955.3812535,
+      "last_checked_ms": 1796049955381
     }
   },
   "last_heartbeat": 0,
@@ -417,15 +420,15 @@
   },
   "stats_moon": {
     "wins": 11,
-    "losses": 30,
-    "net_pnl_u": -55.02
+    "losses": 31,
+    "net_pnl_u": -61.8
   },
   "daily_stats": {
     "date": "2026-11-30",
     "main_sent": 2,
-    "moon_sent": 8,
+    "moon_sent": 9,
     "wins": 2,
-    "losses": 6,
-    "net_pnl_u": -2.82
+    "losses": 7,
+    "net_pnl_u": -9.6
   }
 }
