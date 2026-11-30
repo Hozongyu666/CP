@@ -36,6 +36,9 @@
     },
     "MOON_SHAZ/USDT:USDT": {
       "last_ts": 1796052051.9049199
+    },
+    "MOON_RIVER/USDT:USDT": {
+      "last_ts": 1796055652.0901277
     }
   },
   "active_main": {
@@ -78,7 +81,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795988139.1876223,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "NEAR/USDT": {
       "system": "MAIN",
@@ -119,7 +122,7 @@
       },
       "tp1_hit": false,
       "created_at": 1795989048.548712,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     }
   },
   "active_moon": {
@@ -168,7 +171,7 @@
       "realized_u": 0.0,
       "peak_price": 121.67,
       "created_at": 1795956049.0906491,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "SPACE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -215,7 +218,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005054,
       "created_at": 1795963845.3780863,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -263,7 +266,7 @@
       "realized_u": 0.0,
       "peak_price": 120.0,
       "created_at": 1796007048.94108,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "ENSO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -311,7 +314,7 @@
       "realized_u": 0.0,
       "peak_price": 0.373,
       "created_at": 1796042451.8578918,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -358,7 +361,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07607,
       "created_at": 1796043345.0609841,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "IREN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -405,7 +408,7 @@
       "realized_u": 0.0,
       "peak_price": 15.43,
       "created_at": 1796049955.3812535,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
     },
     "SHAZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -452,7 +455,54 @@
       "realized_u": 0.0,
       "peak_price": 22.68,
       "created_at": 1796052051.9049199,
-      "last_checked_ms": 1796055300000
+      "last_checked_ms": 1796055600000
+    },
+    "RIVER/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "RIVER/USDT:USDT",
+      "inst_id": "RIVER-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 76,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (9.3x)",
+        "🐋 主力狂開倉 OI +29.9%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-01 00:21:03",
+      "current_price": 0.6128,
+      "entry": 0.6128,
+      "sl": 0.56684,
+      "sl_pct": 7.5,
+      "tp1": 0.70472,
+      "tp2": 0.82728,
+      "tp3": 1.10304,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 9.12,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (9.3x)",
+        "異常增倉": "25/25 (1H:+19.3% / 3H:+29.9%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.6128,
+      "created_at": 1796055652.0901277,
+      "last_checked_ms": 1796055652090
     }
   },
   "last_heartbeat": 0,
@@ -470,7 +520,7 @@
   "daily_stats": {
     "date": "2026-12-01",
     "main_sent": 0,
-    "moon_sent": 0,
+    "moon_sent": 1,
     "wins": 0,
     "losses": 0,
     "net_pnl_u": 0.0
