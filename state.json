@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_YB/USDT:USDT": {
-      "last_ts": 1796031954.6344824
-    },
     "MOON_ENSO/USDT:USDT": {
       "last_ts": 1796042451.8578918
     },
@@ -94,7 +91,7 @@
       "realized_u": 0.0,
       "peak_price": 121.67,
       "created_at": 1795956049.0906491,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "SPACE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -141,7 +138,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005054,
       "created_at": 1795963845.3780863,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "ENSO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -189,7 +186,7 @@
       "realized_u": 0.0,
       "peak_price": 0.373,
       "created_at": 1796042451.8578918,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -236,7 +233,7 @@
       "realized_u": 5.4,
       "peak_price": 0.07607,
       "created_at": 1796043345.0609841,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "IREN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -283,7 +280,7 @@
       "realized_u": 0.0,
       "peak_price": 15.43,
       "created_at": 1796049955.3812535,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "SHAZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -330,7 +327,7 @@
       "realized_u": 0.0,
       "peak_price": 22.68,
       "created_at": 1796052051.9049199,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "BE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -377,7 +374,7 @@
       "realized_u": 0.0,
       "peak_price": 206.11,
       "created_at": 1796073645.0918612,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "GAS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -425,7 +422,7 @@
       "realized_u": 0.0,
       "peak_price": 1.0074,
       "created_at": 1796085653.248739,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     },
     "PNUT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -472,7 +469,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02829,
       "created_at": 1796096748.1887841,
-      "last_checked_ms": 1796118000000
+      "last_checked_ms": 1796118300000
     }
   },
   "last_heartbeat": 0,
