@@ -76,7 +76,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796421600000
+      "last_checked_ms": 1796421900000
     },
     "BIGTIME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -124,7 +124,7 @@
       "realized_u": 5.4,
       "peak_price": 0.004551,
       "created_at": 1796357141.4625335,
-      "last_checked_ms": 1796421600000
+      "last_checked_ms": 1796421900000
     },
     "ACT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -146,7 +146,7 @@
       "signal_time_tw": "2026-12-04 14:11:10",
       "current_price": 0.007339,
       "entry": 0.007339,
-      "sl": 0.00685472,
+      "sl": 0.007375694999999999,
       "sl_pct": 6.598719171549259,
       "tp1": 0.008439849999999999,
       "tp2": 0.00990765,
@@ -165,14 +165,14 @@
         "異常增倉": "25/25 (1H:+11.7% / 3H:+24.0%)",
         "軋空燃料": "14/20 (費率:-0.0180%)"
       },
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
+      "rem_ratio": 0.7,
+      "realized_u": 5.4,
       "peak_price": 0.007339,
       "created_at": 1796364653.3147044,
-      "last_checked_ms": 1796421600000
+      "last_checked_ms": 1796421900000
     }
   },
   "last_heartbeat": 0,
