@@ -73,7 +73,7 @@
       "realized_u": 5.4,
       "peak_price": 108.23,
       "created_at": 1796120454.014566,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     },
     "CRWV/USDT:USDT": {
       "system": "MOONSHOT",
@@ -120,7 +120,7 @@
       "realized_u": 0.0,
       "peak_price": 53.27,
       "created_at": 1796223342.7717857,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -142,7 +142,7 @@
       "signal_time_tw": "2026-12-03 14:41:02",
       "current_price": 16.37,
       "entry": 16.37,
-      "sl": 16.45185,
+      "sl": 20.3896,
       "sl_pct": 7.5,
       "tp1": 18.825499999999998,
       "tp2": 22.099500000000003,
@@ -162,13 +162,13 @@
         "軋空燃料": "14/20 (費率:-0.0314%)"
       },
       "tp1_hit": true,
-      "tp2_hit": false,
+      "tp2_hit": true,
       "tp3_hit": false,
-      "rem_ratio": 0.7,
-      "realized_u": 5.4,
-      "peak_price": 16.37,
+      "rem_ratio": 0.4,
+      "realized_u": 18.0,
+      "peak_price": 23.17,
       "created_at": 1796280049.6870584,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     },
     "ALGO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -215,7 +215,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     },
     "AMD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -262,7 +262,7 @@
       "realized_u": 0.0,
       "peak_price": 478.0,
       "created_at": 1796308848.1931722,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     },
     "NBIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -309,7 +309,7 @@
       "realized_u": 0.0,
       "peak_price": 110.0,
       "created_at": 1796309740.556348,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     },
     "SAMSUNG/USDT:USDT": {
       "system": "MOONSHOT",
@@ -356,7 +356,7 @@
       "realized_u": 0.0,
       "peak_price": 159.08,
       "created_at": 1796344864.3097072,
-      "last_checked_ms": 1796347500000
+      "last_checked_ms": 1796347800000
     }
   },
   "last_heartbeat": 0,
