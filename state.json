@@ -76,55 +76,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796424300000
-    },
-    "ACT/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "ACT/USDT:USDT",
-      "inst_id": "ACT-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 94,
-      "tags": [
-        "🌀 底部極致吸籌壓縮",
-        "💣 核爆級巨量 (9.5x)",
-        "🐋 主力狂開倉 OI +24.0%",
-        "🔥 負費率空軍燃料 (-0.018%)"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-04 14:11:10",
-      "current_price": 0.007339,
-      "entry": 0.007339,
-      "sl": 0.007375694999999999,
-      "sl_pct": 6.598719171549259,
-      "tp1": 0.008439849999999999,
-      "tp2": 0.00990765,
-      "tp3": 0.0132102,
-      "leverage": 8,
-      "margin_usdt": 15.0,
-      "notional_usdt": 120.0,
-      "est_loss_sl": 8.03846300585911,
-      "est_profit_tp1": 17.88,
-      "est_profit_tp2": 41.88,
-      "est_jackpot_u": 65.88,
-      "rr_max": 4.4,
-      "breakdown": {
-        "吸籌壓縮": "30/30",
-        "量能核爆": "25/25 (9.5x)",
-        "異常增倉": "25/25 (1H:+11.7% / 3H:+24.0%)",
-        "軋空燃料": "14/20 (費率:-0.0180%)"
-      },
-      "tp1_hit": true,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 0.7,
-      "realized_u": 5.4,
-      "peak_price": 0.007339,
-      "created_at": 1796364653.3147044,
-      "last_checked_ms": 1796424300000
+      "last_checked_ms": 1796424600000
     }
   },
   "last_heartbeat": 0,
@@ -135,16 +87,16 @@
     "net_pnl_u": -10.7
   },
   "stats_moon": {
-    "wins": 19,
+    "wins": 20,
     "losses": 65,
-    "net_pnl_u": -233.63
+    "net_pnl_u": -227.93
   },
   "daily_stats": {
     "date": "2026-12-05",
     "main_sent": 0,
     "moon_sent": 0,
-    "wins": 1,
+    "wins": 2,
     "losses": 1,
-    "net_pnl_u": -2.27
+    "net_pnl_u": 3.43
   }
 }
