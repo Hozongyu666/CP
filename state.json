@@ -33,6 +33,9 @@
     },
     "MOON_GAS/USDT:USDT": {
       "last_ts": 1796355055.4764383
+    },
+    "MOON_BIGTIME/USDT:USDT": {
+      "last_ts": 1796357141.4625335
     }
   },
   "active_main": {},
@@ -82,7 +85,7 @@
       "realized_u": 5.4,
       "peak_price": 108.23,
       "created_at": 1796120454.014566,
-      "last_checked_ms": 1796356800000
+      "last_checked_ms": 1796357100000
     },
     "CRWV/USDT:USDT": {
       "system": "MOONSHOT",
@@ -129,7 +132,7 @@
       "realized_u": 0.0,
       "peak_price": 53.27,
       "created_at": 1796223342.7717857,
-      "last_checked_ms": 1796356800000
+      "last_checked_ms": 1796357100000
     },
     "ALGO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -176,7 +179,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796356800000
+      "last_checked_ms": 1796357100000
     },
     "AMD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -223,7 +226,7 @@
       "realized_u": 0.0,
       "peak_price": 478.0,
       "created_at": 1796308848.1931722,
-      "last_checked_ms": 1796356800000
+      "last_checked_ms": 1796357100000
     },
     "NBIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -270,7 +273,7 @@
       "realized_u": 0.0,
       "peak_price": 110.0,
       "created_at": 1796309740.556348,
-      "last_checked_ms": 1796356800000
+      "last_checked_ms": 1796357100000
     },
     "GAS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -318,7 +321,55 @@
       "realized_u": 0.0,
       "peak_price": 1.0015,
       "created_at": 1796355055.4764383,
-      "last_checked_ms": 1796356800000
+      "last_checked_ms": 1796357100000
+    },
+    "BIGTIME/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "BIGTIME/USDT:USDT",
+      "inst_id": "BIGTIME-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 72,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "📈 放量啟動 (2.8x)",
+        "🐳 持倉暴增 OI +9.2%",
+        "⚡ 極端負費率軋空 (-0.732%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-04 12:05:58",
+      "current_price": 0.004551,
+      "entry": 0.004551,
+      "sl": 0.004284958412448365,
+      "sl_pct": 5.845783070789621,
+      "tp1": 0.00523365,
+      "tp2": 0.006143850000000001,
+      "tp3": 0.0081918,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 7.134939684947545,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "14/25 (2.8x)",
+        "異常增倉": "18/25 (1H:+4.0% / 3H:+9.2%)",
+        "軋空燃料": "20/20 (費率:-0.7321%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.004551,
+      "created_at": 1796357141.4625335,
+      "last_checked_ms": 1796357141462
     }
   },
   "last_heartbeat": 0,
@@ -336,7 +387,7 @@
   "daily_stats": {
     "date": "2026-12-04",
     "main_sent": 0,
-    "moon_sent": 4,
+    "moon_sent": 5,
     "wins": 2,
     "losses": 4,
     "net_pnl_u": 34.14
