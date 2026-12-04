@@ -36,6 +36,9 @@
     },
     "MOON_STABLE/USDT:USDT": {
       "last_ts": 1796359242.1161304
+    },
+    "MOON_ACT/USDT:USDT": {
+      "last_ts": 1796364653.3147044
     }
   },
   "active_main": {},
@@ -85,7 +88,7 @@
       "realized_u": 5.4,
       "peak_price": 108.23,
       "created_at": 1796120454.014566,
-      "last_checked_ms": 1796364300000
+      "last_checked_ms": 1796364600000
     },
     "CRWV/USDT:USDT": {
       "system": "MOONSHOT",
@@ -132,7 +135,7 @@
       "realized_u": 0.0,
       "peak_price": 53.27,
       "created_at": 1796223342.7717857,
-      "last_checked_ms": 1796364300000
+      "last_checked_ms": 1796364600000
     },
     "ALGO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -179,7 +182,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796364300000
+      "last_checked_ms": 1796364600000
     },
     "AMD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -226,7 +229,7 @@
       "realized_u": 0.0,
       "peak_price": 478.0,
       "created_at": 1796308848.1931722,
-      "last_checked_ms": 1796364300000
+      "last_checked_ms": 1796364600000
     },
     "NBIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -273,7 +276,7 @@
       "realized_u": 0.0,
       "peak_price": 110.0,
       "created_at": 1796309740.556348,
-      "last_checked_ms": 1796364300000
+      "last_checked_ms": 1796364600000
     },
     "BIGTIME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -321,7 +324,55 @@
       "realized_u": 0.0,
       "peak_price": 0.004551,
       "created_at": 1796357141.4625335,
-      "last_checked_ms": 1796364300000
+      "last_checked_ms": 1796364600000
+    },
+    "ACT/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "ACT/USDT:USDT",
+      "inst_id": "ACT-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 94,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "💣 核爆級巨量 (9.5x)",
+        "🐋 主力狂開倉 OI +24.0%",
+        "🔥 負費率空軍燃料 (-0.018%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-04 14:11:10",
+      "current_price": 0.007339,
+      "entry": 0.007339,
+      "sl": 0.00685472,
+      "sl_pct": 6.598719171549259,
+      "tp1": 0.008439849999999999,
+      "tp2": 0.00990765,
+      "tp3": 0.0132102,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 8.03846300585911,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "25/25 (9.5x)",
+        "異常增倉": "25/25 (1H:+11.7% / 3H:+24.0%)",
+        "軋空燃料": "14/20 (費率:-0.0180%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.007339,
+      "created_at": 1796364653.3147044,
+      "last_checked_ms": 1796364653314
     }
   },
   "last_heartbeat": 0,
@@ -339,7 +390,7 @@
   "daily_stats": {
     "date": "2026-12-04",
     "main_sent": 0,
-    "moon_sent": 6,
+    "moon_sent": 7,
     "wins": 3,
     "losses": 5,
     "net_pnl_u": 33.55
