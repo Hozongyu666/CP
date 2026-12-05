@@ -64,7 +64,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796468100000
+      "last_checked_ms": 1796468400000
     },
     "O/USDT:USDT": {
       "system": "MOONSHOT",
@@ -111,7 +111,7 @@
       "realized_u": 5.4,
       "peak_price": 0.7384,
       "created_at": 1796432133.9095702,
-      "last_checked_ms": 1796468100000
+      "last_checked_ms": 1796468400000
     },
     "VANA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -159,7 +159,7 @@
       "realized_u": 0.0,
       "peak_price": 0.6243,
       "created_at": 1796455251.758049,
-      "last_checked_ms": 1796468100000
+      "last_checked_ms": 1796468400000
     },
     "MEME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -181,7 +181,7 @@
       "signal_time_tw": "2026-12-05 15:45:53",
       "current_price": 0.0004093,
       "entry": 0.0004093,
-      "sl": 0.00037860249999999997,
+      "sl": 0.00041134649999999994,
       "sl_pct": 7.5,
       "tp1": 0.0004706949999999999,
       "tp2": 0.000552555,
@@ -200,14 +200,14 @@
         "異常增倉": "18/25 (1H:+7.9% / 3H:+3.7%)",
         "軋空燃料": "20/20 (費率:-0.1534%)"
       },
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
+      "rem_ratio": 0.7,
+      "realized_u": 5.4,
       "peak_price": 0.0004093,
       "created_at": 1796456738.282156,
-      "last_checked_ms": 1796468100000
+      "last_checked_ms": 1796468400000
     }
   },
   "last_heartbeat": 0,
