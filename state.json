@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_SAMSUNG/USDT:USDT": {
-      "last_ts": 1796344864.3097072
-    },
     "MOON_CXMT/USDT:USDT": {
       "last_ts": 1796348450.6436834
     },
@@ -76,7 +73,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796431200000
+      "last_checked_ms": 1796431500000
     }
   },
   "last_heartbeat": 0,
