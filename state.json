@@ -61,7 +61,7 @@
       "realized_u": 22.5,
       "peak_price": 0.11439,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796481000000
+      "last_checked_ms": 1796481300000
     },
     "MEME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -109,7 +109,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0004093,
       "created_at": 1796456738.282156,
-      "last_checked_ms": 1796481000000
+      "last_checked_ms": 1796481300000
     }
   },
   "last_heartbeat": 0,
