@@ -35,7 +35,7 @@
       "signal_time_tw": "2026-12-03 15:21:05",
       "current_price": 0.08359,
       "entry": 0.08359,
-      "sl": 0.1011384,
+      "sl": 0.1013672,
       "sl_pct": 3.9448737887307073,
       "tp1": 0.09612849999999999,
       "tp2": 0.1128465,
@@ -59,9 +59,9 @@
       "tp3_hit": false,
       "rem_ratio": 0.4,
       "realized_u": 22.5,
-      "peak_price": 0.11493,
+      "peak_price": 0.11519,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796481600000
+      "last_checked_ms": 1796481900000
     },
     "MEME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -109,7 +109,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0004093,
       "created_at": 1796456738.282156,
-      "last_checked_ms": 1796481600000
+      "last_checked_ms": 1796481900000
     }
   },
   "last_heartbeat": 0,
