@@ -58,55 +58,7 @@
       "realized_u": 22.5,
       "peak_price": 0.12381,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796488200000
-    },
-    "MEME/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "MEME/USDT:USDT",
-      "inst_id": "MEME-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 82,
-      "tags": [
-        "🌀 底部極致吸籌壓縮",
-        "📈 放量啟動 (3.3x)",
-        "🐳 持倉暴增 OI +7.9%",
-        "⚡ 極端負費率軋空 (-0.153%)"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-05 15:45:53",
-      "current_price": 0.0004093,
-      "entry": 0.0004093,
-      "sl": 0.00041134649999999994,
-      "sl_pct": 7.5,
-      "tp1": 0.0004706949999999999,
-      "tp2": 0.000552555,
-      "tp3": 0.0007367399999999999,
-      "leverage": 8,
-      "margin_usdt": 15.0,
-      "notional_usdt": 120.0,
-      "est_loss_sl": 9.12,
-      "est_profit_tp1": 17.88,
-      "est_profit_tp2": 41.88,
-      "est_jackpot_u": 65.88,
-      "rr_max": 4.4,
-      "breakdown": {
-        "吸籌壓縮": "30/30",
-        "量能核爆": "14/25 (3.3x)",
-        "異常增倉": "18/25 (1H:+7.9% / 3H:+3.7%)",
-        "軋空燃料": "20/20 (費率:-0.1534%)"
-      },
-      "tp1_hit": true,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 0.7,
-      "realized_u": 5.4,
-      "peak_price": 0.0004093,
-      "created_at": 1796456738.282156,
-      "last_checked_ms": 1796488200000
+      "last_checked_ms": 1796488500000
     }
   },
   "last_heartbeat": 0,
@@ -117,16 +69,16 @@
     "net_pnl_u": -10.7
   },
   "stats_moon": {
-    "wins": 21,
+    "wins": 22,
     "losses": 66,
-    "net_pnl_u": -208.18
+    "net_pnl_u": -202.48
   },
   "daily_stats": {
     "date": "2026-12-06",
     "main_sent": 0,
     "moon_sent": 0,
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
-    "net_pnl_u": 0.0
+    "net_pnl_u": 5.7
   }
 }
