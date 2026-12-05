@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_BIGTIME/USDT:USDT": {
-      "last_ts": 1796357141.4625335
-    },
     "MOON_STABLE/USDT:USDT": {
       "last_ts": 1796359242.1161304
     },
@@ -67,7 +64,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08359,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796443200000
+      "last_checked_ms": 1796443500000
     },
     "O/USDT:USDT": {
       "system": "MOONSHOT",
@@ -114,7 +111,7 @@
       "realized_u": 0.0,
       "peak_price": 0.7384,
       "created_at": 1796432133.9095702,
-      "last_checked_ms": 1796443200000
+      "last_checked_ms": 1796443500000
     }
   },
   "last_heartbeat": 0,
