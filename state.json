@@ -9,6 +9,12 @@
     },
     "MOON_JELLYJELLY/USDT:USDT": {
       "last_ts": 1796532945.1725252
+    },
+    "MOON_RAY/USDT:USDT": {
+      "last_ts": 1796554537.2131217
+    },
+    "MOON_AAVE/USDT:USDT": {
+      "last_ts": 1796554537.2131217
     }
   },
   "active_main": {},
@@ -59,7 +65,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796554200000
+      "last_checked_ms": 1796554500000
     },
     "JELLYJELLY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -106,7 +112,101 @@
       "realized_u": 0.0,
       "peak_price": 0.03725,
       "created_at": 1796532945.1725252,
-      "last_checked_ms": 1796554200000
+      "last_checked_ms": 1796554500000
+    },
+    "RAY/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "RAY/USDT:USDT",
+      "inst_id": "RAY-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 74,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "📈 放量啟動 (2.8x)",
+        "⚡ 極端負費率軋空 (-0.070%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-06 18:55:56",
+      "current_price": 1.155,
+      "entry": 1.155,
+      "sl": 1.0963584,
+      "sl_pct": 5.077194805194811,
+      "tp1": 1.32825,
+      "tp2": 1.5592500000000002,
+      "tp3": 2.079,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 7.765792207792217,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "14/25 (2.8x)",
+        "異常增倉": "10/25 (1H:+2.5% / 3H:+2.7%)",
+        "軋空燃料": "20/20 (費率:-0.0699%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 1.155,
+      "created_at": 1796554537.2131217,
+      "last_checked_ms": 1796554537213
+    },
+    "AAVE/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "AAVE/USDT:USDT",
+      "inst_id": "AAVE-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 74,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "🔥 異常爆量 (3.5x)",
+        "🐳 持倉暴增 OI +6.4%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-06 18:55:59",
+      "current_price": 82.11,
+      "entry": 82.11,
+      "sl": 78.38784,
+      "sl_pct": 4.533138472780419,
+      "tp1": 94.42649999999999,
+      "tp2": 110.8485,
+      "tp3": 147.798,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 6.94970770917063,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "20/25 (3.5x)",
+        "異常增倉": "18/25 (1H:+5.1% / 3H:+6.4%)",
+        "軋空燃料": "6/20 (費率:-0.0107%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 82.11,
+      "created_at": 1796554537.2131217,
+      "last_checked_ms": 1796554537213
     }
   },
   "last_heartbeat": 0,
@@ -124,7 +224,7 @@
   "daily_stats": {
     "date": "2026-12-06",
     "main_sent": 0,
-    "moon_sent": 3,
+    "moon_sent": 5,
     "wins": 2,
     "losses": 1,
     "net_pnl_u": 44.89
