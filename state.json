@@ -61,7 +61,7 @@
       "realized_u": 22.5,
       "peak_price": 0.13608,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796516400000
+      "last_checked_ms": 1796516700000
     },
     "ZK/USDT:USDT": {
       "system": "MOONSHOT",
@@ -83,7 +83,7 @@
       "signal_time_tw": "2026-12-06 00:55:57",
       "current_price": 0.005596,
       "entry": 0.005596,
-      "sl": 0.005176300000000001,
+      "sl": 0.00562398,
       "sl_pct": 7.5,
       "tp1": 0.0064354,
       "tp2": 0.007554600000000001,
@@ -102,14 +102,14 @@
         "異常增倉": "25/25 (1H:+9.6% / 3H:+12.5%)",
         "軋空燃料": "14/20 (費率:-0.0354%)"
       },
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
+      "rem_ratio": 0.7,
+      "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796516400000
+      "last_checked_ms": 1796516700000
     }
   },
   "last_heartbeat": 0,
