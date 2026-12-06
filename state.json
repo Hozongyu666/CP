@@ -65,7 +65,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796538900000
+      "last_checked_ms": 1796539200000
     },
     "JELLYJELLY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -112,7 +112,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03725,
       "created_at": 1796532945.1725252,
-      "last_checked_ms": 1796538900000
+      "last_checked_ms": 1796539200000
     }
   },
   "last_heartbeat": 0,
