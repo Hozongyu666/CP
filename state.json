@@ -71,7 +71,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796570100000
+      "last_checked_ms": 1796570400000
     },
     "JELLYJELLY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -92,7 +92,7 @@
       "signal_time_tw": "2026-12-06 12:55:58",
       "current_price": 0.03725,
       "entry": 0.03725,
-      "sl": 0.03445625,
+      "sl": 0.03743625,
       "sl_pct": 7.5,
       "tp1": 0.042837499999999994,
       "tp2": 0.0502875,
@@ -111,14 +111,14 @@
         "異常增倉": "25/25 (1H:+12.0% / 3H:+12.2%)",
         "軋空燃料": "6/20 (費率:+0.0050%)"
       },
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
+      "rem_ratio": 0.7,
+      "realized_u": 5.4,
       "peak_price": 0.03725,
       "created_at": 1796532945.1725252,
-      "last_checked_ms": 1796570100000
+      "last_checked_ms": 1796570400000
     },
     "RAY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -165,7 +165,7 @@
       "realized_u": 0.0,
       "peak_price": 1.155,
       "created_at": 1796554537.2131217,
-      "last_checked_ms": 1796570100000
+      "last_checked_ms": 1796570400000
     },
     "AAVE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -212,7 +212,7 @@
       "realized_u": 0.0,
       "peak_price": 82.11,
       "created_at": 1796554537.2131217,
-      "last_checked_ms": 1796570100000
+      "last_checked_ms": 1796570400000
     },
     "MET/USDT:USDT": {
       "system": "MOONSHOT",
@@ -260,7 +260,7 @@
       "realized_u": 0.0,
       "peak_price": 0.1492,
       "created_at": 1796555756.646265,
-      "last_checked_ms": 1796570100000
+      "last_checked_ms": 1796570400000
     },
     "ESP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -308,7 +308,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0935,
       "created_at": 1796568050.547589,
-      "last_checked_ms": 1796570100000
+      "last_checked_ms": 1796570400000
     }
   },
   "last_heartbeat": 0,
