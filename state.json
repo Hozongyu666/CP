@@ -9,6 +9,9 @@
     },
     "MOON_ZK/USDT:USDT": {
       "last_ts": 1796489744.5924351
+    },
+    "MOON_OL/USDT:USDT": {
+      "last_ts": 1796524257.981011
     }
   },
   "active_main": {},
@@ -58,7 +61,7 @@
       "realized_u": 22.5,
       "peak_price": 0.13608,
       "created_at": 1796282451.8191404,
-      "last_checked_ms": 1796523900000
+      "last_checked_ms": 1796524200000
     },
     "ZK/USDT:USDT": {
       "system": "MOONSHOT",
@@ -106,7 +109,54 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796523900000
+      "last_checked_ms": 1796524200000
+    },
+    "OL/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "OL/USDT:USDT",
+      "inst_id": "OL-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 81,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "🔥 異常爆量 (3.8x)",
+        "🐋 主力狂開倉 OI +12.1%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-06 10:31:09",
+      "current_price": 0.001653,
+      "entry": 0.001653,
+      "sl": 0.001529025,
+      "sl_pct": 7.5,
+      "tp1": 0.0019009499999999998,
+      "tp2": 0.00223155,
+      "tp3": 0.0029754,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 9.12,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "20/25 (3.8x)",
+        "異常增倉": "25/25 (1H:+12.1% / 3H:+8.2%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.001653,
+      "created_at": 1796524257.981011,
+      "last_checked_ms": 1796524257981
     }
   },
   "last_heartbeat": 0,
@@ -124,7 +174,7 @@
   "daily_stats": {
     "date": "2026-12-06",
     "main_sent": 0,
-    "moon_sent": 1,
+    "moon_sent": 2,
     "wins": 1,
     "losses": 0,
     "net_pnl_u": 5.7
