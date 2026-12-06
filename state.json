@@ -12,6 +12,9 @@
     },
     "MOON_OL/USDT:USDT": {
       "last_ts": 1796524257.981011
+    },
+    "MOON_JELLYJELLY/USDT:USDT": {
+      "last_ts": 1796532945.1725252
     }
   },
   "active_main": {},
@@ -62,7 +65,54 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796532600000
+      "last_checked_ms": 1796532900000
+    },
+    "JELLYJELLY/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "JELLYJELLY/USDT:USDT",
+      "inst_id": "JELLYJELLY-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 76,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (74.4x)",
+        "🐋 主力狂開倉 OI +12.2%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-06 12:55:58",
+      "current_price": 0.03725,
+      "entry": 0.03725,
+      "sl": 0.03445625,
+      "sl_pct": 7.5,
+      "tp1": 0.042837499999999994,
+      "tp2": 0.0502875,
+      "tp3": 0.06705,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 9.12,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (74.4x)",
+        "異常增倉": "25/25 (1H:+12.0% / 3H:+12.2%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.03725,
+      "created_at": 1796532945.1725252,
+      "last_checked_ms": 1796532945172
     }
   },
   "last_heartbeat": 0,
@@ -80,7 +130,7 @@
   "daily_stats": {
     "date": "2026-12-06",
     "main_sent": 0,
-    "moon_sent": 2,
+    "moon_sent": 3,
     "wins": 2,
     "losses": 1,
     "net_pnl_u": 44.89
