@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_VANA/USDT:USDT": {
-      "last_ts": 1796455251.758049
-    },
     "MOON_MEME/USDT:USDT": {
       "last_ts": 1796456738.282156
     },
@@ -65,7 +62,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796541300000
+      "last_checked_ms": 1796541600000
     },
     "JELLYJELLY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -112,7 +109,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03725,
       "created_at": 1796532945.1725252,
-      "last_checked_ms": 1796541300000
+      "last_checked_ms": 1796541600000
     }
   },
   "last_heartbeat": 0,
