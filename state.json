@@ -68,7 +68,7 @@
       "realized_u": 5.4,
       "peak_price": 0.005596,
       "created_at": 1796489744.5924351,
-      "last_checked_ms": 1796567100000
+      "last_checked_ms": 1796567400000
     },
     "JELLYJELLY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -115,7 +115,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03725,
       "created_at": 1796532945.1725252,
-      "last_checked_ms": 1796567100000
+      "last_checked_ms": 1796567400000
     },
     "RAY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -162,7 +162,7 @@
       "realized_u": 0.0,
       "peak_price": 1.155,
       "created_at": 1796554537.2131217,
-      "last_checked_ms": 1796567100000
+      "last_checked_ms": 1796567400000
     },
     "AAVE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -209,7 +209,7 @@
       "realized_u": 0.0,
       "peak_price": 82.11,
       "created_at": 1796554537.2131217,
-      "last_checked_ms": 1796567100000
+      "last_checked_ms": 1796567400000
     },
     "MET/USDT:USDT": {
       "system": "MOONSHOT",
@@ -257,7 +257,7 @@
       "realized_u": 0.0,
       "peak_price": 0.1492,
       "created_at": 1796555756.646265,
-      "last_checked_ms": 1796567100000
+      "last_checked_ms": 1796567400000
     }
   },
   "last_heartbeat": 0,
