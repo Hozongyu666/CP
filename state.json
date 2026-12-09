@@ -79,7 +79,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02132,
       "created_at": 1796611245.9724934,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "ZHIPU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -126,7 +126,7 @@
       "realized_u": 0.0,
       "peak_price": 50.39,
       "created_at": 1796699442.0039494,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "TRB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -173,7 +173,7 @@
       "realized_u": 0.0,
       "peak_price": 12.16,
       "created_at": 1796712647.7332857,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "CFX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -220,7 +220,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02842,
       "created_at": 1796718055.185743,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "ACT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -267,7 +267,7 @@
       "realized_u": 0.0,
       "peak_price": 0.011634,
       "created_at": 1796719545.3635602,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -314,7 +314,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06408,
       "created_at": 1796776852.5294192,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -361,7 +361,7 @@
       "realized_u": 0.0,
       "peak_price": 22.44,
       "created_at": 1796780451.1289928,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "KAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -408,7 +408,7 @@
       "realized_u": 5.4,
       "peak_price": 0.002429,
       "created_at": 1796780744.5803816,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "CXMT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -455,54 +455,7 @@
       "realized_u": 0.0,
       "peak_price": 6.103,
       "created_at": 1796795742.5438426,
-      "last_checked_ms": 1796843100000
-    },
-    "ONDO/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "ONDO/USDT:USDT",
-      "inst_id": "ONDO-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 79,
-      "tags": [
-        "🌀 底部極致吸籌壓縮",
-        "💣 核爆級巨量 (8.4x)",
-        "🔥 負費率空軍燃料 (-0.016%)"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-09 16:20:57",
-      "current_price": 0.2353,
-      "entry": 0.2353,
-      "sl": 0.2249856,
-      "sl_pct": 4.383510412239695,
-      "tp1": 0.270595,
-      "tp2": 0.317655,
-      "tp3": 0.42354,
-      "leverage": 10,
-      "margin_usdt": 15.0,
-      "notional_usdt": 150.0,
-      "est_loss_sl": 6.7252656183595425,
-      "est_profit_tp1": 22.35,
-      "est_profit_tp2": 52.35,
-      "est_jackpot_u": 82.35,
-      "rr_max": 5.5,
-      "breakdown": {
-        "吸籌壓縮": "30/30",
-        "量能核爆": "25/25 (8.4x)",
-        "異常增倉": "10/25 (1H:-0.4% / 3H:+1.8%)",
-        "軋空燃料": "14/20 (費率:-0.0163%)"
-      },
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
-      "peak_price": 0.2353,
-      "created_at": 1796804443.6581972,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "ALLO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -549,7 +502,7 @@
       "realized_u": 18.0,
       "peak_price": 0.19404,
       "created_at": 1796824546.0376673,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "MUU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -596,7 +549,7 @@
       "realized_u": 0.0,
       "peak_price": 12.12,
       "created_at": 1796826952.628515,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "KORU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -643,7 +596,7 @@
       "realized_u": 0.0,
       "peak_price": 7.738,
       "created_at": 1796827848.6186712,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     },
     "OL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -691,7 +644,7 @@
       "realized_u": 0.0,
       "peak_price": 0.001932,
       "created_at": 1796841339.4905405,
-      "last_checked_ms": 1796843100000
+      "last_checked_ms": 1796843400000
     }
   },
   "last_heartbeat": 0,
@@ -703,15 +656,15 @@
   },
   "stats_moon": {
     "wins": 28,
-    "losses": 85,
-    "net_pnl_u": -151.05
+    "losses": 86,
+    "net_pnl_u": -157.78
   },
   "daily_stats": {
     "date": "2026-12-10",
     "main_sent": 0,
     "moon_sent": 1,
     "wins": 0,
-    "losses": 0,
-    "net_pnl_u": 0.0
+    "losses": 1,
+    "net_pnl_u": -6.73
   }
 }
