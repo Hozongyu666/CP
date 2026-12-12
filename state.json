@@ -27,6 +27,9 @@
     },
     "MOON_DOOD/USDT:USDT": {
       "last_ts": 1797053139.915144
+    },
+    "MOON_STRN/USDT:USDT": {
+      "last_ts": 1797089139.2926085
     }
   },
   "active_main": {
@@ -69,7 +72,7 @@
       },
       "tp1_hit": false,
       "created_at": 1796916949.157218,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "XRP/USDT": {
       "system": "MAIN",
@@ -110,7 +113,7 @@
       },
       "tp1_hit": false,
       "created_at": 1796993153.1187465,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     }
   },
   "active_moon": {
@@ -159,7 +162,7 @@
       "realized_u": 0.0,
       "peak_price": 21.96,
       "created_at": 1796920858.7633572,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "MMT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -207,7 +210,7 @@
       "realized_u": 0.0,
       "peak_price": 0.1101,
       "created_at": 1796961349.1373177,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "SENT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -254,7 +257,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02482,
       "created_at": 1796982356.5576,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "PI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -301,7 +304,7 @@
       "realized_u": 0.0,
       "peak_price": 0.05153,
       "created_at": 1796986539.727393,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "OKB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -348,7 +351,7 @@
       "realized_u": 0.0,
       "peak_price": 82.93,
       "created_at": 1797003955.1069527,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "GIGGLE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -395,7 +398,7 @@
       "realized_u": 0.0,
       "peak_price": 18.79,
       "created_at": 1797008146.4103718,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "PONS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -442,7 +445,7 @@
       "realized_u": 0.0,
       "peak_price": 0.13492,
       "created_at": 1797040542.8887465,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
     },
     "CASHCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -489,7 +492,55 @@
       "realized_u": 0.0,
       "peak_price": 0.05435,
       "created_at": 1797042668.58072,
-      "last_checked_ms": 1797088800000
+      "last_checked_ms": 1797089100000
+    },
+    "STRN/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "STRN/USDT:USDT",
+      "inst_id": "STRN-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 82,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "📈 放量啟動 (2.8x)",
+        "🐳 持倉暴增 OI +9.1%",
+        "⚡ 極端負費率軋空 (-0.490%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-12 23:25:49",
+      "current_price": 0.09013,
+      "entry": 0.09013,
+      "sl": 0.08337025,
+      "sl_pct": 7.5,
+      "tp1": 0.10364949999999999,
+      "tp2": 0.1216755,
+      "tp3": 0.16223400000000002,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 9.12,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "14/25 (2.8x)",
+        "異常增倉": "18/25 (1H:+4.6% / 3H:+9.1%)",
+        "軋空燃料": "20/20 (費率:-0.4899%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.09013,
+      "created_at": 1797089139.2926085,
+      "last_checked_ms": 1797089139292
     }
   },
   "last_heartbeat": 0,
@@ -507,7 +558,7 @@
   "daily_stats": {
     "date": "2026-12-12",
     "main_sent": 0,
-    "moon_sent": 8,
+    "moon_sent": 9,
     "wins": 0,
     "losses": 6,
     "net_pnl_u": -38.87
