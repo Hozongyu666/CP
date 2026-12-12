@@ -69,7 +69,7 @@
       },
       "tp1_hit": false,
       "created_at": 1796993153.1187465,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     }
   },
   "active_moon": {
@@ -118,7 +118,7 @@
       "realized_u": 0.0,
       "peak_price": 21.96,
       "created_at": 1796920858.7633572,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "MMT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -166,7 +166,7 @@
       "realized_u": 0.0,
       "peak_price": 0.1101,
       "created_at": 1796961349.1373177,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "SENT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -213,7 +213,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02482,
       "created_at": 1796982356.5576,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "PI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -260,7 +260,7 @@
       "realized_u": 0.0,
       "peak_price": 0.05153,
       "created_at": 1796986539.727393,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "OKB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -307,7 +307,7 @@
       "realized_u": 0.0,
       "peak_price": 82.93,
       "created_at": 1797003955.1069527,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "GIGGLE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -354,7 +354,7 @@
       "realized_u": 0.0,
       "peak_price": 18.79,
       "created_at": 1797008146.4103718,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "PONS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -401,7 +401,7 @@
       "realized_u": 0.0,
       "peak_price": 0.13492,
       "created_at": 1797040542.8887465,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "CASHCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -448,7 +448,7 @@
       "realized_u": 0.0,
       "peak_price": 0.05435,
       "created_at": 1797042668.58072,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     },
     "STRN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -496,11 +496,11 @@
       "realized_u": 0.0,
       "peak_price": 0.09013,
       "created_at": 1797089139.2926085,
-      "last_checked_ms": 1797090300000
+      "last_checked_ms": 1797090600000
     }
   },
   "last_heartbeat": 0,
-  "last_daily_report_date": "2026-12-11",
+  "last_daily_report_date": "2026-12-12",
   "stats_main": {
     "wins": 2,
     "losses": 8,
