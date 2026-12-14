@@ -88,7 +88,7 @@
       "realized_u": 0.0,
       "peak_price": 117.4,
       "created_at": 1797105054.7646842,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     },
     "DATA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -135,7 +135,7 @@
       "realized_u": 5.4,
       "peak_price": 0.05738,
       "created_at": 1797122749.3724468,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     },
     "SHELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -182,7 +182,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03785,
       "created_at": 1797165341.4537122,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -229,7 +229,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     },
     "CRO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -276,7 +276,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03594,
       "created_at": 1797234656.9740088,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     },
     "TAO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -323,7 +323,7 @@
       "realized_u": 0.0,
       "peak_price": 157.6,
       "created_at": 1797256542.3031383,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     },
     "DELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -370,7 +370,7 @@
       "realized_u": 0.0,
       "peak_price": 313.67,
       "created_at": 1797259557.431777,
-      "last_checked_ms": 1797263700000
+      "last_checked_ms": 1797264000000
     }
   },
   "last_heartbeat": 0,
@@ -386,11 +386,11 @@
     "net_pnl_u": -282.25
   },
   "daily_stats": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "main_sent": 0,
-    "moon_sent": 13,
-    "wins": 2,
-    "losses": 10,
-    "net_pnl_u": -63.09
+    "moon_sent": 0,
+    "wins": 0,
+    "losses": 0,
+    "net_pnl_u": 0.0
   }
 }
