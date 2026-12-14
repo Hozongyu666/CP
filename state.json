@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_NES/USDT:USDT": {
-      "last_ts": 1797194141.9887452
-    },
     "MOON_STRK/USDT:USDT": {
       "last_ts": 1797216651.3601732
     },
@@ -82,7 +79,7 @@
       "realized_u": 5.4,
       "peak_price": 0.05738,
       "created_at": 1797122749.3724468,
-      "last_checked_ms": 1797280200000
+      "last_checked_ms": 1797280500000
     },
     "SHELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -129,7 +126,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03785,
       "created_at": 1797165341.4537122,
-      "last_checked_ms": 1797280200000
+      "last_checked_ms": 1797280500000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -176,7 +173,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797280200000
+      "last_checked_ms": 1797280500000
     },
     "CRO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -223,7 +220,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03594,
       "created_at": 1797234656.9740088,
-      "last_checked_ms": 1797280200000
+      "last_checked_ms": 1797280500000
     },
     "DELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -270,7 +267,7 @@
       "realized_u": 0.0,
       "peak_price": 313.67,
       "created_at": 1797259557.431777,
-      "last_checked_ms": 1797280200000
+      "last_checked_ms": 1797280500000
     }
   },
   "last_heartbeat": 0,
