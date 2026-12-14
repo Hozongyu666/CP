@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_INIT/USDT:USDT": {
-      "last_ts": 1797165651.0289776
-    },
     "MOON_ENS/USDT:USDT": {
       "last_ts": 1797180940.3243072
     },
@@ -85,7 +82,7 @@
       "realized_u": 0.0,
       "peak_price": 82.93,
       "created_at": 1797003955.1069527,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "QUANT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -132,7 +129,7 @@
       "realized_u": 0.0,
       "peak_price": 117.4,
       "created_at": 1797105054.7646842,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "DATA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -179,7 +176,7 @@
       "realized_u": 5.4,
       "peak_price": 0.05738,
       "created_at": 1797122749.3724468,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "SHELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -226,7 +223,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03785,
       "created_at": 1797165341.4537122,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -273,7 +270,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "CRO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -320,7 +317,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03594,
       "created_at": 1797234656.9740088,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "MAGIC/USDT:USDT": {
       "system": "MOONSHOT",
@@ -367,7 +364,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07846,
       "created_at": 1797240938.0887856,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     },
     "TRUMP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -415,7 +412,7 @@
       "realized_u": 0.0,
       "peak_price": 0.8194,
       "created_at": 1797244263.4853623,
-      "last_checked_ms": 1797251700000
+      "last_checked_ms": 1797252000000
     }
   },
   "last_heartbeat": 0,
