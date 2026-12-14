@@ -36,6 +36,9 @@
     },
     "MOON_TAO/USDT:USDT": {
       "last_ts": 1797256542.3031383
+    },
+    "MOON_DELL/USDT:USDT": {
+      "last_ts": 1797259557.431777
     }
   },
   "active_main": {},
@@ -85,7 +88,7 @@
       "realized_u": 0.0,
       "peak_price": 82.93,
       "created_at": 1797003955.1069527,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "QUANT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -132,7 +135,7 @@
       "realized_u": 0.0,
       "peak_price": 117.4,
       "created_at": 1797105054.7646842,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "DATA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -179,7 +182,7 @@
       "realized_u": 5.4,
       "peak_price": 0.05738,
       "created_at": 1797122749.3724468,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "SHELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -226,7 +229,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03785,
       "created_at": 1797165341.4537122,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -273,7 +276,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "CRO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -320,7 +323,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03594,
       "created_at": 1797234656.9740088,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "TRUMP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -368,7 +371,7 @@
       "realized_u": 0.0,
       "peak_price": 0.8194,
       "created_at": 1797244263.4853623,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
     },
     "TAO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -415,7 +418,54 @@
       "realized_u": 0.0,
       "peak_price": 157.6,
       "created_at": 1797256542.3031383,
-      "last_checked_ms": 1797259200000
+      "last_checked_ms": 1797259500000
+    },
+    "DELL/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "DELL/USDT:USDT",
+      "inst_id": "DELL-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 76,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (11.5x)",
+        "🐋 主力狂開倉 OI +14.4%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-14 22:46:16",
+      "current_price": 313.67,
+      "entry": 313.67,
+      "sl": 298.1952,
+      "sl_pct": 4.9334651066407424,
+      "tp1": 360.7205,
+      "tp2": 423.45450000000005,
+      "tp3": 564.606,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 7.550197659961113,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (11.5x)",
+        "異常增倉": "25/25 (1H:+14.4% / 3H:+14.1%)",
+        "軋空燃料": "6/20 (費率:+0.0000%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 313.67,
+      "created_at": 1797259557.431777,
+      "last_checked_ms": 1797259557431
     }
   },
   "last_heartbeat": 0,
@@ -433,7 +483,7 @@
   "daily_stats": {
     "date": "2026-12-14",
     "main_sent": 0,
-    "moon_sent": 12,
+    "moon_sent": 13,
     "wins": 2,
     "losses": 9,
     "net_pnl_u": -57.56
