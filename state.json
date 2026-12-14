@@ -33,6 +33,9 @@
     },
     "MOON_TRUMP/USDT:USDT": {
       "last_ts": 1797244263.4853623
+    },
+    "MOON_TAO/USDT:USDT": {
+      "last_ts": 1797256542.3031383
     }
   },
   "active_main": {},
@@ -82,7 +85,7 @@
       "realized_u": 0.0,
       "peak_price": 82.93,
       "created_at": 1797003955.1069527,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
     },
     "QUANT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -129,7 +132,7 @@
       "realized_u": 0.0,
       "peak_price": 117.4,
       "created_at": 1797105054.7646842,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
     },
     "DATA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -176,7 +179,7 @@
       "realized_u": 5.4,
       "peak_price": 0.05738,
       "created_at": 1797122749.3724468,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
     },
     "SHELL/USDT:USDT": {
       "system": "MOONSHOT",
@@ -223,7 +226,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03785,
       "created_at": 1797165341.4537122,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -270,7 +273,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
     },
     "CRO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -317,7 +320,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03594,
       "created_at": 1797234656.9740088,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
     },
     "TRUMP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -365,7 +368,54 @@
       "realized_u": 0.0,
       "peak_price": 0.8194,
       "created_at": 1797244263.4853623,
-      "last_checked_ms": 1797256200000
+      "last_checked_ms": 1797256500000
+    },
+    "TAO/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "TAO/USDT:USDT",
+      "inst_id": "TAO-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 74,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "🔥 異常爆量 (4.3x)",
+        "🐳 持倉暴增 OI +5.5%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-14 21:55:52",
+      "current_price": 157.6,
+      "entry": 157.6,
+      "sl": 150.41696,
+      "sl_pct": 4.557766497461933,
+      "tp1": 181.23999999999998,
+      "tp2": 212.76000000000002,
+      "tp3": 283.68,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 6.986649746192899,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "20/25 (4.3x)",
+        "異常增倉": "18/25 (1H:+2.4% / 3H:+5.5%)",
+        "軋空燃料": "6/20 (費率:+0.0088%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 157.6,
+      "created_at": 1797256542.3031383,
+      "last_checked_ms": 1797256542303
     }
   },
   "last_heartbeat": 0,
@@ -383,7 +433,7 @@
   "daily_stats": {
     "date": "2026-12-14",
     "main_sent": 0,
-    "moon_sent": 11,
+    "moon_sent": 12,
     "wins": 2,
     "losses": 9,
     "net_pnl_u": -57.56
