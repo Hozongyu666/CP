@@ -76,7 +76,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03785,
       "created_at": 1797165341.4537122,
-      "last_checked_ms": 1797306900000
+      "last_checked_ms": 1797307200000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -123,7 +123,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797306900000
+      "last_checked_ms": 1797307200000
     },
     "CRO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -170,55 +170,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03594,
       "created_at": 1797234656.9740088,
-      "last_checked_ms": 1797306900000
-    },
-    "MEME/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "MEME/USDT:USDT",
-      "inst_id": "MEME-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 90,
-      "tags": [
-        "🚀 強勢箱體突破",
-        "💣 核爆級巨量 (34.4x)",
-        "🐋 主力狂開倉 OI +36.3%",
-        "⚡ 極端負費率軋空 (-0.187%)"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-15 09:55:49",
-      "current_price": 0.0003775,
-      "entry": 0.0003775,
-      "sl": 0.00034918750000000005,
-      "sl_pct": 7.5,
-      "tp1": 0.000434125,
-      "tp2": 0.0005096250000000001,
-      "tp3": 0.0006795000000000001,
-      "leverage": 8,
-      "margin_usdt": 15.0,
-      "notional_usdt": 120.0,
-      "est_loss_sl": 9.12,
-      "est_profit_tp1": 17.88,
-      "est_profit_tp2": 41.88,
-      "est_jackpot_u": 65.88,
-      "rr_max": 4.4,
-      "breakdown": {
-        "吸籌壓縮": "20/30",
-        "量能核爆": "25/25 (34.4x)",
-        "異常增倉": "25/25 (1H:+31.1% / 3H:+36.3%)",
-        "軋空燃料": "20/20 (費率:-0.1870%)"
-      },
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
-      "peak_price": 0.0003775,
-      "created_at": 1797299740.207017,
-      "last_checked_ms": 1797306900000
+      "last_checked_ms": 1797307200000
     }
   },
   "last_heartbeat": 0,
@@ -230,15 +182,15 @@
   },
   "stats_moon": {
     "wins": 41,
-    "losses": 128,
-    "net_pnl_u": -306.76
+    "losses": 129,
+    "net_pnl_u": -315.88
   },
   "daily_stats": {
     "date": "2026-12-15",
     "main_sent": 0,
     "moon_sent": 2,
     "wins": 1,
-    "losses": 4,
-    "net_pnl_u": -24.51
+    "losses": 5,
+    "net_pnl_u": -33.63
   }
 }
