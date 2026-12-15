@@ -58,7 +58,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797350100000
+      "last_checked_ms": 1797350400000
     },
     "UVXY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -105,7 +105,7 @@
       "realized_u": 0.0,
       "peak_price": 23.56,
       "created_at": 1797348660.9768703,
-      "last_checked_ms": 1797350100000
+      "last_checked_ms": 1797350400000
     }
   },
   "last_heartbeat": 0,
@@ -121,11 +121,11 @@
     "net_pnl_u": -331.78
   },
   "daily_stats": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "main_sent": 0,
-    "moon_sent": 3,
-    "wins": 1,
-    "losses": 7,
-    "net_pnl_u": -49.53
+    "moon_sent": 0,
+    "wins": 0,
+    "losses": 0,
+    "net_pnl_u": 0.0
   }
 }
