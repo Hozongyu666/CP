@@ -6,6 +6,9 @@
     },
     "MOON_MEME/USDT:USDT": {
       "last_ts": 1797299740.207017
+    },
+    "MOON_UVXY/USDT:USDT": {
+      "last_ts": 1797348660.9768703
     }
   },
   "active_main": {},
@@ -55,7 +58,54 @@
       "realized_u": 0.0,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797348300000
+      "last_checked_ms": 1797348600000
+    },
+    "UVXY/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "UVXY/USDT:USDT",
+      "inst_id": "UVXY-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 76,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (5.5x)",
+        "🐋 主力狂開倉 OI +29.0%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-15 23:31:09",
+      "current_price": 23.56,
+      "entry": 23.56,
+      "sl": 22.508480000000002,
+      "sl_pct": 4.463157894736828,
+      "tp1": 27.093999999999998,
+      "tp2": 31.806,
+      "tp3": 42.408,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 6.844736842105241,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (5.5x)",
+        "異常增倉": "25/25 (1H:+29.0% / 3H:+22.6%)",
+        "軋空燃料": "6/20 (費率:+0.0000%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 23.56,
+      "created_at": 1797348660.9768703,
+      "last_checked_ms": 1797348660976
     }
   },
   "last_heartbeat": 0,
@@ -73,7 +123,7 @@
   "daily_stats": {
     "date": "2026-12-15",
     "main_sent": 0,
-    "moon_sent": 2,
+    "moon_sent": 3,
     "wins": 1,
     "losses": 7,
     "net_pnl_u": -49.53
