@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_DATA/USDT:USDT": {
-      "last_ts": 1797297649.7561426
-    },
     "MOON_MEME/USDT:USDT": {
       "last_ts": 1797299740.207017
     },
@@ -61,7 +58,7 @@
       "realized_u": 6.75,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797383700000
+      "last_checked_ms": 1797384000000
     },
     "UVXY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -108,7 +105,7 @@
       "realized_u": 0.0,
       "peak_price": 23.56,
       "created_at": 1797348660.9768703,
-      "last_checked_ms": 1797383700000
+      "last_checked_ms": 1797384000000
     },
     "S/USDT:USDT": {
       "system": "MOONSHOT",
@@ -156,7 +153,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0248,
       "created_at": 1797352260.9927487,
-      "last_checked_ms": 1797383700000
+      "last_checked_ms": 1797384000000
     }
   },
   "last_heartbeat": 0,
