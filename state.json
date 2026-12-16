@@ -24,6 +24,9 @@
     },
     "MOON_CFX/USDT:USDT": {
       "last_ts": 1797400253.5298185
+    },
+    "MOON_RAVE/USDT:USDT": {
+      "last_ts": 1797405950.3444486
     }
   },
   "active_main": {},
@@ -73,7 +76,7 @@
       "realized_u": 6.75,
       "peak_price": 0.04073,
       "created_at": 1797183340.5997167,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "UVXY/USDT:USDT": {
       "system": "MOONSHOT",
@@ -120,7 +123,7 @@
       "realized_u": 0.0,
       "peak_price": 23.56,
       "created_at": 1797348660.9768703,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "S/USDT:USDT": {
       "system": "MOONSHOT",
@@ -168,7 +171,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0248,
       "created_at": 1797352260.9927487,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -215,7 +218,7 @@
       "realized_u": 0.0,
       "peak_price": 112.76,
       "created_at": 1797384938.1729577,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "TRUTH/USDT:USDT": {
       "system": "MOONSHOT",
@@ -262,7 +265,7 @@
       "realized_u": 0.0,
       "peak_price": 0.00723,
       "created_at": 1797389145.8058817,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "ZHONGJI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -309,7 +312,7 @@
       "realized_u": 0.0,
       "peak_price": 67.39,
       "created_at": 1797391542.9834564,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "WOO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -356,7 +359,7 @@
       "realized_u": 0.0,
       "peak_price": 0.014074,
       "created_at": 1797398740.2642941,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
     },
     "CFX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -403,7 +406,54 @@
       "realized_u": 0.0,
       "peak_price": 0.03124,
       "created_at": 1797400253.5298185,
-      "last_checked_ms": 1797405600000
+      "last_checked_ms": 1797405900000
+    },
+    "RAVE/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "RAVE/USDT:USDT",
+      "inst_id": "RAVE-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 75,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "📈 放量啟動 (2.8x)",
+        "🐋 主力狂開倉 OI +13.6%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-16 15:25:59",
+      "current_price": 0.06055,
+      "entry": 0.06055,
+      "sl": 0.05723580205938694,
+      "sl_pct": 5.473489579872927,
+      "tp1": 0.0696325,
+      "tp2": 0.08174250000000001,
+      "tp3": 0.10899,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 6.688187495847513,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "14/25 (2.8x)",
+        "異常增倉": "25/25 (1H:+7.5% / 3H:+13.6%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.06055,
+      "created_at": 1797405950.3444486,
+      "last_checked_ms": 1797405950344
     }
   },
   "last_heartbeat": 0,
@@ -421,7 +471,7 @@
   "daily_stats": {
     "date": "2026-12-16",
     "main_sent": 0,
-    "moon_sent": 7,
+    "moon_sent": 8,
     "wins": 0,
     "losses": 1,
     "net_pnl_u": -9.12
