@@ -15,6 +15,9 @@
     },
     "MOON_KUAISHOU/USDT:USDT": {
       "last_ts": 1797824148.1597106
+    },
+    "MOON_HYUNDAI/USDT:USDT": {
+      "last_ts": 1797831953.6037374
     }
   },
   "active_main": {},
@@ -64,7 +67,7 @@
       "realized_u": 0.0,
       "peak_price": 474.48,
       "created_at": 1797605742.4506252,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
     },
     "PLTR/USDT:USDT": {
       "system": "MOONSHOT",
@@ -111,7 +114,7 @@
       "realized_u": 0.0,
       "peak_price": 205.68,
       "created_at": 1797609077.76772,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
     },
     "BARD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -159,7 +162,7 @@
       "realized_u": 0.0,
       "peak_price": 0.08453,
       "created_at": 1797711354.1014352,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
     },
     "USELESS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -207,7 +210,7 @@
       "realized_u": 0.0,
       "peak_price": 0.12391,
       "created_at": 1797767746.6065845,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
     },
     "BIGTIME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -255,7 +258,7 @@
       "realized_u": 0.0,
       "peak_price": 0.004279,
       "created_at": 1797817246.4825108,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -302,7 +305,7 @@
       "realized_u": 0.0,
       "peak_price": 30.35,
       "created_at": 1797822664.021292,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
     },
     "KUAISHOU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -349,7 +352,55 @@
       "realized_u": 0.0,
       "peak_price": 3.0157,
       "created_at": 1797824148.1597106,
-      "last_checked_ms": 1797831600000
+      "last_checked_ms": 1797831900000
+    },
+    "HYUNDAI/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "HYUNDAI/USDT:USDT",
+      "inst_id": "HYUNDAI-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 73,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "📈 放量啟動 (3.0x)",
+        "🐋 主力狂開倉 OI +42.9%",
+        "🔥 負費率空軍燃料 (-0.047%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-21 13:46:04",
+      "current_price": 233.47,
+      "entry": 233.47,
+      "sl": 225.29854999999998,
+      "sl_pct": 3.5000000000000004,
+      "tp1": 268.4905,
+      "tp2": 315.1845,
+      "tp3": 420.246,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 5.400000000000001,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "14/25 (3.0x)",
+        "異常增倉": "25/25 (1H:-3.0% / 3H:+42.9%)",
+        "軋空燃料": "14/20 (費率:-0.0469%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 233.47,
+      "created_at": 1797831953.6037374,
+      "last_checked_ms": 1797831953603
     }
   },
   "last_heartbeat": 0,
@@ -367,7 +418,7 @@
   "daily_stats": {
     "date": "2026-12-21",
     "main_sent": 0,
-    "moon_sent": 4,
+    "moon_sent": 5,
     "wins": 2,
     "losses": 2,
     "net_pnl_u": -4.17
