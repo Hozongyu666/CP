@@ -79,7 +79,7 @@
       "realized_u": 0.0,
       "peak_price": 474.48,
       "created_at": 1797605742.4506252,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "PLTR/USDT:USDT": {
       "system": "MOONSHOT",
@@ -126,7 +126,7 @@
       "realized_u": 0.0,
       "peak_price": 205.68,
       "created_at": 1797609077.76772,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "USELESS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -174,7 +174,7 @@
       "realized_u": 0.0,
       "peak_price": 0.12391,
       "created_at": 1797767746.6065845,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "MINIMAX/USDT:USDT": {
       "system": "MOONSHOT",
@@ -221,7 +221,7 @@
       "realized_u": 0.0,
       "peak_price": 30.35,
       "created_at": 1797822664.021292,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "KUAISHOU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -268,7 +268,7 @@
       "realized_u": 0.0,
       "peak_price": 3.0157,
       "created_at": 1797824148.1597106,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "HYUNDAI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -316,7 +316,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "DOS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -363,7 +363,7 @@
       "realized_u": 0.0,
       "peak_price": 0.05763,
       "created_at": 1797852673.1762161,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "HUMA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -411,7 +411,7 @@
       "realized_u": 0.0,
       "peak_price": 0.005372,
       "created_at": 1797852673.1762161,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "KAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -459,7 +459,7 @@
       "realized_u": 0.0,
       "peak_price": 0.002337,
       "created_at": 1797855967.9554353,
-      "last_checked_ms": 1797856200000
+      "last_checked_ms": 1797856500000
     },
     "TRUST/USDT:USDT": {
       "system": "MOONSHOT",
@@ -506,7 +506,7 @@
       "realized_u": 0.0,
       "peak_price": 0.09349,
       "created_at": 1797856267.9202802,
-      "last_checked_ms": 1797856267920
+      "last_checked_ms": 1797856500000
     }
   },
   "last_heartbeat": 0,
