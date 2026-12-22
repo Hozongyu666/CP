@@ -4,9 +4,6 @@
     "MOON_WET/USDT:USDT": {
       "last_ts": 1797941756.6518834
     },
-    "MOON_OL/USDT:USDT": {
-      "last_ts": 1797869455.4214394
-    },
     "MAIN_BTC/USDT": {
       "last_ts": 1797918048.0402794
     },
@@ -60,7 +57,7 @@
       },
       "tp1_hit": false,
       "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797955500000
+      "last_checked_ms": 1797955800000
     }
   },
   "active_moon": {
@@ -110,7 +107,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797955500000
+      "last_checked_ms": 1797955800000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -157,7 +154,7 @@
       "realized_u": 0.0,
       "peak_price": 91.89,
       "created_at": 1797947451.7157142,
-      "last_checked_ms": 1797955500000
+      "last_checked_ms": 1797955800000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -204,7 +201,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1797955500000
+      "last_checked_ms": 1797955800000
     }
   },
   "last_heartbeat": 0,
