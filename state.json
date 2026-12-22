@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_ENSO/USDT:USDT": {
-      "last_ts": 1797856870.0711462
-    },
     "MOON_WET/USDT:USDT": {
       "last_ts": 1797941756.6518834
     },
@@ -60,7 +57,7 @@
       },
       "tp1_hit": false,
       "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797943200000
+      "last_checked_ms": 1797943500000
     }
   },
   "active_moon": {
@@ -110,7 +107,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797943200000
+      "last_checked_ms": 1797943500000
     },
     "ASTS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -157,7 +154,7 @@
       "realized_u": 0.0,
       "peak_price": 33.41,
       "created_at": 1797862554.0438116,
-      "last_checked_ms": 1797943200000
+      "last_checked_ms": 1797943500000
     }
   },
   "last_heartbeat": 0,
