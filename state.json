@@ -11,7 +11,7 @@
       "last_ts": 1797856870.0711462
     },
     "MOON_WET/USDT:USDT": {
-      "last_ts": 1797857455.8368752
+      "last_ts": 1797941756.6518834
     },
     "MOON_FOGO/USDT:USDT": {
       "last_ts": 1797860144.2193978
@@ -66,7 +66,7 @@
       },
       "tp1_hit": false,
       "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797941400000
+      "last_checked_ms": 1797941700000
     }
   },
   "active_moon": {
@@ -116,7 +116,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797941400000
+      "last_checked_ms": 1797941700000
     },
     "ASTS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -163,7 +163,55 @@
       "realized_u": 0.0,
       "peak_price": 33.41,
       "created_at": 1797862554.0438116,
-      "last_checked_ms": 1797941400000
+      "last_checked_ms": 1797941700000
+    },
+    "WET/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "WET/USDT:USDT",
+      "inst_id": "WET-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 82,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "📈 放量啟動 (3.1x)",
+        "🐳 持倉暴增 OI +7.2%",
+        "⚡ 極端負費率軋空 (-0.135%)"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-22 20:16:06",
+      "current_price": 0.03434,
+      "entry": 0.03434,
+      "sl": 0.03268281707710494,
+      "sl_pct": 4.82580932700949,
+      "tp1": 0.039491,
+      "tp2": 0.046359000000000004,
+      "tp3": 0.061812000000000006,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 7.388713990514235,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "14/25 (3.1x)",
+        "異常增倉": "18/25 (1H:+7.2% / 3H:+6.2%)",
+        "軋空燃料": "20/20 (費率:-0.1351%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.03434,
+      "created_at": 1797941756.6518834,
+      "last_checked_ms": 1797941756651
     }
   },
   "last_heartbeat": 0,
@@ -181,7 +229,7 @@
   "daily_stats": {
     "date": "2026-12-22",
     "main_sent": 1,
-    "moon_sent": 1,
+    "moon_sent": 2,
     "wins": 1,
     "losses": 6,
     "net_pnl_u": -40.63
