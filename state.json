@@ -60,7 +60,7 @@
       },
       "tp1_hit": false,
       "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797954300000
+      "last_checked_ms": 1797954600000
     }
   },
   "active_moon": {
@@ -110,7 +110,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797954300000
+      "last_checked_ms": 1797954600000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -157,7 +157,7 @@
       "realized_u": 0.0,
       "peak_price": 91.89,
       "created_at": 1797947451.7157142,
-      "last_checked_ms": 1797954300000
+      "last_checked_ms": 1797954600000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -204,11 +204,11 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1797954300000
+      "last_checked_ms": 1797954600000
     }
   },
   "last_heartbeat": 0,
-  "last_daily_report_date": "2026-12-21",
+  "last_daily_report_date": "2026-12-22",
   "stats_main": {
     "wins": 2,
     "losses": 10,
