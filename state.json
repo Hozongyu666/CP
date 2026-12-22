@@ -17,49 +17,7 @@
       "last_ts": 1797950152.4765391
     }
   },
-  "active_main": {
-    "BTC/USDT": {
-      "system": "MAIN",
-      "symbol": "BTC/USDT",
-      "timeframe": "1h",
-      "side": "SHORT",
-      "matched_tfs": [
-        "4h順風",
-        "1h進場"
-      ],
-      "score": 84,
-      "tags": [
-        "🎯 反彈確認轉空"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-22 13:40:51",
-      "current_price": 45004.4,
-      "entry": 45004.4,
-      "sl": 46037.617623668586,
-      "sl_pct": 2.2958146840499696,
-      "tp1": 43454.57356449713,
-      "tp1_pct": 3.443722026074946,
-      "tp2": 42318.03417846168,
-      "tp2_pct": 5.969118178529918,
-      "leverage": 4,
-      "margin_usdt": 18.2,
-      "notional_usdt": 72.8,
-      "est_loss_sl": 1.7441530899883777,
-      "est_profit_tp1": 2.4342296349825605,
-      "est_profit_tp2": 4.27271803396978,
-      "rr_tp1": 1.5,
-      "rr_tp2": 2.6,
-      "breakdown": {
-        "4H+1H空頭": "30/30",
-        "順風形態": "26/32",
-        "量能確認": "13/18",
-        "大盤/RSI": "15/20"
-      },
-      "tp1_hit": false,
-      "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797971100000
-    }
-  },
+  "active_main": {},
   "active_moon": {
     "HYUNDAI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -107,7 +65,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797971100000
+      "last_checked_ms": 1797971400000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -154,7 +112,7 @@
       "realized_u": 0.0,
       "peak_price": 91.89,
       "created_at": 1797947451.7157142,
-      "last_checked_ms": 1797971100000
+      "last_checked_ms": 1797971400000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -201,15 +159,15 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1797971100000
+      "last_checked_ms": 1797971400000
     }
   },
   "last_heartbeat": 0,
   "last_daily_report_date": "2026-12-22",
   "stats_main": {
     "wins": 2,
-    "losses": 10,
-    "net_pnl_u": -16.23
+    "losses": 11,
+    "net_pnl_u": -17.97
   },
   "stats_moon": {
     "wins": 52,
@@ -221,7 +179,7 @@
     "main_sent": 0,
     "moon_sent": 0,
     "wins": 0,
-    "losses": 0,
-    "net_pnl_u": 0.0
+    "losses": 1,
+    "net_pnl_u": -1.74
   }
 }
