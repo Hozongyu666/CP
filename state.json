@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_HYUNDAI/USDT:USDT": {
-      "last_ts": 1797831953.6037374
-    },
     "MOON_ZK/USDT:USDT": {
       "last_ts": 1797836159.5821567
     },
@@ -78,7 +75,7 @@
       },
       "tp1_hit": false,
       "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797918048040
+      "last_checked_ms": 1797918300000
     }
   },
   "active_moon": {
@@ -127,7 +124,7 @@
       "realized_u": 0.0,
       "peak_price": 30.35,
       "created_at": 1797822664.021292,
-      "last_checked_ms": 1797918000000
+      "last_checked_ms": 1797918300000
     },
     "KUAISHOU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -174,7 +171,7 @@
       "realized_u": 0.0,
       "peak_price": 3.0157,
       "created_at": 1797824148.1597106,
-      "last_checked_ms": 1797918000000
+      "last_checked_ms": 1797918300000
     },
     "HYUNDAI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -222,7 +219,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797918000000
+      "last_checked_ms": 1797918300000
     },
     "ASTS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -269,7 +266,7 @@
       "realized_u": 0.0,
       "peak_price": 33.41,
       "created_at": 1797862554.0438116,
-      "last_checked_ms": 1797918000000
+      "last_checked_ms": 1797918300000
     }
   },
   "last_heartbeat": 0,
