@@ -12,6 +12,9 @@
     },
     "MAIN_BTC/USDT": {
       "last_ts": 1797918048.0402794
+    },
+    "MOON_BZ/USDT:USDT": {
+      "last_ts": 1797947451.7157142
     }
   },
   "active_main": {
@@ -54,7 +57,7 @@
       },
       "tp1_hit": false,
       "created_at": 1797918048.0402794,
-      "last_checked_ms": 1797947100000
+      "last_checked_ms": 1797947400000
     }
   },
   "active_moon": {
@@ -104,7 +107,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1797947100000
+      "last_checked_ms": 1797947400000
     },
     "ASTS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -151,7 +154,54 @@
       "realized_u": 0.0,
       "peak_price": 33.41,
       "created_at": 1797862554.0438116,
-      "last_checked_ms": 1797947100000
+      "last_checked_ms": 1797947400000
+    },
+    "BZ/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "BZ/USDT:USDT",
+      "inst_id": "BZ-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 76,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (8.2x)",
+        "🐋 主力狂開倉 OI +16.4%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-22 21:51:02",
+      "current_price": 91.89,
+      "entry": 91.89,
+      "sl": 88.67385,
+      "sl_pct": 3.5000000000000004,
+      "tp1": 105.67349999999999,
+      "tp2": 124.0515,
+      "tp3": 165.40200000000002,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 5.400000000000001,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (8.2x)",
+        "異常增倉": "25/25 (1H:+16.4% / 3H:+14.3%)",
+        "軋空燃料": "6/20 (費率:+0.0000%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 91.89,
+      "created_at": 1797947451.7157142,
+      "last_checked_ms": 1797947451715
     }
   },
   "last_heartbeat": 0,
@@ -169,7 +219,7 @@
   "daily_stats": {
     "date": "2026-12-22",
     "main_sent": 1,
-    "moon_sent": 2,
+    "moon_sent": 3,
     "wins": 1,
     "losses": 7,
     "net_pnl_u": -48.02
