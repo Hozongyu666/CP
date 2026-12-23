@@ -74,7 +74,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1798038300000
+      "last_checked_ms": 1798038600000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -121,7 +121,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1798038300000
+      "last_checked_ms": 1798038600000
     },
     "EGLD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -168,7 +168,7 @@
       "realized_u": 0.0,
       "peak_price": 2.465,
       "created_at": 1797994550.6191785,
-      "last_checked_ms": 1798038300000
+      "last_checked_ms": 1798038600000
     },
     "WLFI/USDT:USDT": {
       "system": "MOONSHOT",
@@ -215,7 +215,7 @@
       "realized_u": 0.0,
       "peak_price": 0.006824,
       "created_at": 1798022770.9005945,
-      "last_checked_ms": 1798038300000
+      "last_checked_ms": 1798038600000
     },
     "CRML/USDT:USDT": {
       "system": "MOONSHOT",
@@ -263,7 +263,7 @@
       "realized_u": 0.0,
       "peak_price": 2.9467,
       "created_at": 1798028748.9194045,
-      "last_checked_ms": 1798038300000
+      "last_checked_ms": 1798038600000
     },
     "RIVER/USDT:USDT": {
       "system": "MOONSHOT",
@@ -311,7 +311,7 @@
       "realized_u": 0.0,
       "peak_price": 1.2178,
       "created_at": 1798029065.4821339,
-      "last_checked_ms": 1798038300000
+      "last_checked_ms": 1798038600000
     }
   },
   "last_heartbeat": 0,
