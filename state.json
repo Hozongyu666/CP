@@ -74,7 +74,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1798017000000
+      "last_checked_ms": 1798017300000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -121,7 +121,7 @@
       "realized_u": 0.0,
       "peak_price": 91.89,
       "created_at": 1797947451.7157142,
-      "last_checked_ms": 1798017000000
+      "last_checked_ms": 1798017300000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -168,7 +168,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1798017000000
+      "last_checked_ms": 1798017300000
     },
     "EGLD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -215,7 +215,7 @@
       "realized_u": 0.0,
       "peak_price": 2.465,
       "created_at": 1797994550.6191785,
-      "last_checked_ms": 1798017000000
+      "last_checked_ms": 1798017300000
     },
     "KAITO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -262,7 +262,7 @@
       "realized_u": 0.0,
       "peak_price": 0.1123,
       "created_at": 1798003547.6720347,
-      "last_checked_ms": 1798017000000
+      "last_checked_ms": 1798017300000
     }
   },
   "last_heartbeat": 0,
