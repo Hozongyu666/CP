@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_EGLD/USDT:USDT": {
-      "last_ts": 1797994550.6191785
-    },
     "MOON_KAITO/USDT:USDT": {
       "last_ts": 1798003547.6720347
     },
@@ -80,7 +77,7 @@
       "realized_u": 0.0,
       "peak_price": 233.47,
       "created_at": 1797831953.6037374,
-      "last_checked_ms": 1798080600000
+      "last_checked_ms": 1798080900000
     },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -127,7 +124,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1798080600000
+      "last_checked_ms": 1798080900000
     },
     "RIVER/USDT:USDT": {
       "system": "MOONSHOT",
@@ -175,7 +172,7 @@
       "realized_u": 0.0,
       "peak_price": 1.2178,
       "created_at": 1798029065.4821339,
-      "last_checked_ms": 1798080600000
+      "last_checked_ms": 1798080900000
     },
     "ANUU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -222,7 +219,7 @@
       "realized_u": 0.0,
       "peak_price": 39.255,
       "created_at": 1798039570.8069425,
-      "last_checked_ms": 1798080600000
+      "last_checked_ms": 1798080900000
     },
     "WLD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -270,7 +267,7 @@
       "realized_u": 0.0,
       "peak_price": 0.264,
       "created_at": 1798048570.7753677,
-      "last_checked_ms": 1798080600000
+      "last_checked_ms": 1798080900000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -317,7 +314,7 @@
       "realized_u": 0.0,
       "peak_price": 107.62,
       "created_at": 1798078876.3428388,
-      "last_checked_ms": 1798080600000
+      "last_checked_ms": 1798080900000
     }
   },
   "last_heartbeat": 0,
