@@ -28,54 +28,6 @@
   },
   "active_main": {},
   "active_moon": {
-    "HYUNDAI/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "HYUNDAI/USDT:USDT",
-      "inst_id": "HYUNDAI-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 73,
-      "tags": [
-        "🚀 強勢箱體突破",
-        "📈 放量啟動 (3.0x)",
-        "🐋 主力狂開倉 OI +42.9%",
-        "🔥 負費率空軍燃料 (-0.047%)"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-21 13:46:04",
-      "current_price": 233.47,
-      "entry": 233.47,
-      "sl": 225.29854999999998,
-      "sl_pct": 3.5000000000000004,
-      "tp1": 268.4905,
-      "tp2": 315.1845,
-      "tp3": 420.246,
-      "leverage": 10,
-      "margin_usdt": 15.0,
-      "notional_usdt": 150.0,
-      "est_loss_sl": 5.400000000000001,
-      "est_profit_tp1": 22.35,
-      "est_profit_tp2": 52.35,
-      "est_jackpot_u": 82.35,
-      "rr_max": 5.5,
-      "breakdown": {
-        "吸籌壓縮": "20/30",
-        "量能核爆": "14/25 (3.0x)",
-        "異常增倉": "25/25 (1H:-3.0% / 3H:+42.9%)",
-        "軋空燃料": "14/20 (費率:-0.0469%)"
-      },
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
-      "peak_price": 233.47,
-      "created_at": 1797831953.6037374,
-      "last_checked_ms": 1798091100000
-    },
     "BERA/USDT:USDT": {
       "system": "MOONSHOT",
       "symbol": "BERA/USDT:USDT",
@@ -121,7 +73,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06336,
       "created_at": 1797950152.4765391,
-      "last_checked_ms": 1798091100000
+      "last_checked_ms": 1798091400000
     },
     "RIVER/USDT:USDT": {
       "system": "MOONSHOT",
@@ -169,7 +121,7 @@
       "realized_u": 0.0,
       "peak_price": 1.2178,
       "created_at": 1798029065.4821339,
-      "last_checked_ms": 1798091100000
+      "last_checked_ms": 1798091400000
     },
     "ANUU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -216,7 +168,7 @@
       "realized_u": 0.0,
       "peak_price": 39.255,
       "created_at": 1798039570.8069425,
-      "last_checked_ms": 1798091100000
+      "last_checked_ms": 1798091400000
     },
     "WLD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -264,7 +216,7 @@
       "realized_u": 0.0,
       "peak_price": 0.264,
       "created_at": 1798048570.7753677,
-      "last_checked_ms": 1798091100000
+      "last_checked_ms": 1798091400000
     },
     "UNITREE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -311,7 +263,7 @@
       "realized_u": 0.0,
       "peak_price": 107.62,
       "created_at": 1798078876.3428388,
-      "last_checked_ms": 1798091100000
+      "last_checked_ms": 1798091400000
     }
   },
   "last_heartbeat": 0,
