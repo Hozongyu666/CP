@@ -28,53 +28,6 @@
   },
   "active_main": {},
   "active_moon": {
-    "ANUU/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "ANUU/USDT:USDT",
-      "inst_id": "ANUU-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 86,
-      "tags": [
-        "🌀 底部極致吸籌壓縮",
-        "💣 核爆級巨量 (13.6x)",
-        "🐋 主力狂開倉 OI +26.8%"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-23 23:26:19",
-      "current_price": 39.255,
-      "entry": 39.255,
-      "sl": 36.813468714670734,
-      "sl_pct": 6.219669558856881,
-      "tp1": 45.14325,
-      "tp2": 52.99425000000001,
-      "tp3": 70.659,
-      "leverage": 8,
-      "margin_usdt": 15.0,
-      "notional_usdt": 120.0,
-      "est_loss_sl": 7.583603470628258,
-      "est_profit_tp1": 17.88,
-      "est_profit_tp2": 41.88,
-      "est_jackpot_u": 65.88,
-      "rr_max": 4.4,
-      "breakdown": {
-        "吸籌壓縮": "30/30",
-        "量能核爆": "25/25 (13.6x)",
-        "異常增倉": "25/25 (1H:+24.5% / 3H:+26.8%)",
-        "軋空燃料": "6/20 (費率:+0.0000%)"
-      },
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
-      "peak_price": 39.255,
-      "created_at": 1798039570.8069425,
-      "last_checked_ms": 1798298700000
-    },
     "CYPH/USDT:USDT": {
       "system": "MOONSHOT",
       "symbol": "CYPH/USDT:USDT",
@@ -121,7 +74,7 @@
       "realized_u": 0.0,
       "peak_price": 12.7551,
       "created_at": 1798123558.4149454,
-      "last_checked_ms": 1798298700000
+      "last_checked_ms": 1798299000000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -168,7 +121,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06973,
       "created_at": 1798158054.634066,
-      "last_checked_ms": 1798298700000
+      "last_checked_ms": 1798299000000
     },
     "MOVE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -216,7 +169,7 @@
       "realized_u": 5.4,
       "peak_price": 0.00419,
       "created_at": 1798247471.5342145,
-      "last_checked_ms": 1798298700000
+      "last_checked_ms": 1798299000000
     },
     "ME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -264,7 +217,7 @@
       "realized_u": 0.0,
       "peak_price": 0.03247,
       "created_at": 1798253451.9943357,
-      "last_checked_ms": 1798298700000
+      "last_checked_ms": 1798299000000
     }
   },
   "last_heartbeat": 0,
