@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_AXIS/USDT:USDT": {
-      "last_ts": 1798158054.634066
-    },
     "MOON_CNPY/USDT:USDT": {
       "last_ts": 1798179954.9783099
     },
@@ -68,7 +65,7 @@
       "realized_u": 0.0,
       "peak_price": 1.2178,
       "created_at": 1798029065.4821339,
-      "last_checked_ms": 1798244100000
+      "last_checked_ms": 1798244400000
     },
     "ANUU/USDT:USDT": {
       "system": "MOONSHOT",
@@ -115,7 +112,7 @@
       "realized_u": 0.0,
       "peak_price": 39.255,
       "created_at": 1798039570.8069425,
-      "last_checked_ms": 1798244100000
+      "last_checked_ms": 1798244400000
     },
     "CYPH/USDT:USDT": {
       "system": "MOONSHOT",
@@ -163,7 +160,7 @@
       "realized_u": 0.0,
       "peak_price": 12.7551,
       "created_at": 1798123558.4149454,
-      "last_checked_ms": 1798244100000
+      "last_checked_ms": 1798244400000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -210,7 +207,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06973,
       "created_at": 1798158054.634066,
-      "last_checked_ms": 1798244100000
+      "last_checked_ms": 1798244400000
     },
     "WET/USDT:USDT": {
       "system": "MOONSHOT",
@@ -257,7 +254,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04474,
       "created_at": 1798243550.0393841,
-      "last_checked_ms": 1798244100000
+      "last_checked_ms": 1798244400000
     }
   },
   "last_heartbeat": 0,
