@@ -83,7 +83,7 @@
       "realized_u": 0.0,
       "peak_price": 12.7551,
       "created_at": 1798123558.4149454,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     },
     "BIGTIME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -131,7 +131,7 @@
       "realized_u": 5.4,
       "peak_price": 0.004454,
       "created_at": 1798332046.6720514,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     },
     "SAHARA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -179,7 +179,7 @@
       "realized_u": 0.0,
       "peak_price": 0.004317,
       "created_at": 1798338350.3114128,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     },
     "BEAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -226,7 +226,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04852,
       "created_at": 1798345549.1875753,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     },
     "NVD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -273,7 +273,7 @@
       "realized_u": 0.0,
       "peak_price": 4.6956,
       "created_at": 1798356343.2886953,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     },
     "CASHCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -320,7 +320,7 @@
       "realized_u": 0.0,
       "peak_price": 0.05111,
       "created_at": 1798363259.9029007,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     },
     "PIPPIN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -341,7 +341,7 @@
       "signal_time_tw": "2026-12-27 19:41:03",
       "current_price": 0.01053,
       "entry": 0.01053,
-      "sl": 0.010161449999999999,
+      "sl": 0.010582649999999999,
       "sl_pct": 3.5000000000000004,
       "tp1": 0.012109499999999999,
       "tp2": 0.0142155,
@@ -360,14 +360,14 @@
         "異常增倉": "25/25 (1H:+12.6% / 3H:+23.4%)",
         "軋空燃料": "6/20 (費率:+0.0050%)"
       },
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
+      "rem_ratio": 0.7,
+      "realized_u": 6.75,
       "peak_price": 0.01053,
       "created_at": 1798371654.4463403,
-      "last_checked_ms": 1798381800000
+      "last_checked_ms": 1798382100000
     }
   },
   "last_heartbeat": 0,
