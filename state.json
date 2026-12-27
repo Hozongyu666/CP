@@ -86,7 +86,7 @@
       "realized_u": 0.0,
       "peak_price": 12.7551,
       "created_at": 1798123558.4149454,
-      "last_checked_ms": 1798336500000
+      "last_checked_ms": 1798336800000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -133,7 +133,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06973,
       "created_at": 1798158054.634066,
-      "last_checked_ms": 1798336500000
+      "last_checked_ms": 1798336800000
     },
     "MOVE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -181,7 +181,7 @@
       "realized_u": 5.4,
       "peak_price": 0.00419,
       "created_at": 1798247471.5342145,
-      "last_checked_ms": 1798336500000
+      "last_checked_ms": 1798336800000
     },
     "RLS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -228,7 +228,7 @@
       "realized_u": 0.0,
       "peak_price": 0.001204,
       "created_at": 1798307749.481088,
-      "last_checked_ms": 1798336500000
+      "last_checked_ms": 1798336800000
     },
     "BIGTIME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -250,7 +250,7 @@
       "signal_time_tw": "2026-12-27 08:40:54",
       "current_price": 0.004454,
       "entry": 0.004454,
-      "sl": 0.00411995,
+      "sl": 0.004476269999999999,
       "sl_pct": 7.5,
       "tp1": 0.005122099999999999,
       "tp2": 0.0060129,
@@ -269,14 +269,14 @@
         "異常增倉": "25/25 (1H:+35.2% / 3H:+35.9%)",
         "軋空燃料": "20/20 (費率:-0.5360%)"
       },
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "tp3_hit": false,
-      "rem_ratio": 1.0,
-      "realized_u": 0.0,
+      "rem_ratio": 0.7,
+      "realized_u": 5.4,
       "peak_price": 0.004454,
       "created_at": 1798332046.6720514,
-      "last_checked_ms": 1798336500000
+      "last_checked_ms": 1798336800000
     },
     "API3/USDT:USDT": {
       "system": "MOONSHOT",
@@ -324,7 +324,7 @@
       "realized_u": 0.0,
       "peak_price": 0.1572,
       "created_at": 1798335062.2531126,
-      "last_checked_ms": 1798336500000
+      "last_checked_ms": 1798336800000
     }
   },
   "last_heartbeat": 0,
