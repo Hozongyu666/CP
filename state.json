@@ -21,6 +21,9 @@
     },
     "MOON_BARD/USDT:USDT": {
       "last_ts": 1798464351.7741516
+    },
+    "MOON_SKY/USDT:USDT": {
+      "last_ts": 1798465561.033052
     }
   },
   "active_main": {},
@@ -71,7 +74,7 @@
       "realized_u": 0.0,
       "peak_price": 0.004317,
       "created_at": 1798338350.3114128,
-      "last_checked_ms": 1798465200000
+      "last_checked_ms": 1798465500000
     },
     "CORE/USDT:USDT": {
       "system": "MOONSHOT",
@@ -118,7 +121,7 @@
       "realized_u": 0.0,
       "peak_price": 0.007389,
       "created_at": 1798382749.9940403,
-      "last_checked_ms": 1798465200000
+      "last_checked_ms": 1798465500000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -165,7 +168,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07182,
       "created_at": 1798416656.834577,
-      "last_checked_ms": 1798465200000
+      "last_checked_ms": 1798465500000
     },
     "H/USDT:USDT": {
       "system": "MOONSHOT",
@@ -212,7 +215,7 @@
       "realized_u": 0.0,
       "peak_price": 0.004586,
       "created_at": 1798457463.243232,
-      "last_checked_ms": 1798465200000
+      "last_checked_ms": 1798465500000
     },
     "BARD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -259,7 +262,54 @@
       "realized_u": 0.0,
       "peak_price": 0.08852,
       "created_at": 1798464351.7741516,
-      "last_checked_ms": 1798465200000
+      "last_checked_ms": 1798465500000
+    },
+    "SKY/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "SKY/USDT:USDT",
+      "inst_id": "SKY-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 81,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "🔥 異常爆量 (4.9x)",
+        "🐋 主力狂開倉 OI +12.4%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-28 21:46:13",
+      "current_price": 0.04551,
+      "entry": 0.04551,
+      "sl": 0.04391715,
+      "sl_pct": 3.5000000000000004,
+      "tp1": 0.0523365,
+      "tp2": 0.06143850000000001,
+      "tp3": 0.081918,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 5.400000000000001,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "20/25 (4.9x)",
+        "異常增倉": "25/25 (1H:+10.3% / 3H:+12.4%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.04551,
+      "created_at": 1798465561.033052,
+      "last_checked_ms": 1798465561033
     }
   },
   "last_heartbeat": 0,
@@ -277,7 +327,7 @@
   "daily_stats": {
     "date": "2026-12-28",
     "main_sent": 0,
-    "moon_sent": 6,
+    "moon_sent": 7,
     "wins": 2,
     "losses": 6,
     "net_pnl_u": -28.8
