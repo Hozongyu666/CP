@@ -39,6 +39,9 @@
     },
     "MOON_CYPH/USDT:USDT": {
       "last_ts": 1798558266.4051561
+    },
+    "MOON_CHIP/USDT:USDT": {
+      "last_ts": 1798562457.6393101
     }
   },
   "active_main": {},
@@ -88,7 +91,7 @@
       "realized_u": 5.4,
       "peak_price": 0.007389,
       "created_at": 1798382749.9940403,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -135,7 +138,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07182,
       "created_at": 1798416656.834577,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
     },
     "BARD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -182,7 +185,7 @@
       "realized_u": 0.0,
       "peak_price": 0.08852,
       "created_at": 1798464351.7741516,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
     },
     "CRML/USDT:USDT": {
       "system": "MOONSHOT",
@@ -229,7 +232,7 @@
       "realized_u": 0.0,
       "peak_price": 4.1625,
       "created_at": 1798554952.434392,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
     },
     "USAR/USDT:USDT": {
       "system": "MOONSHOT",
@@ -276,7 +279,7 @@
       "realized_u": 0.0,
       "peak_price": 7.455,
       "created_at": 1798554952.434392,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
     },
     "BOME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -323,7 +326,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0004427,
       "created_at": 1798556145.8364563,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
     },
     "CYPH/USDT:USDT": {
       "system": "MOONSHOT",
@@ -371,7 +374,54 @@
       "realized_u": 0.0,
       "peak_price": 15.7122,
       "created_at": 1798558266.4051561,
-      "last_checked_ms": 1798562100000
+      "last_checked_ms": 1798562400000
+    },
+    "CHIP/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "CHIP/USDT:USDT",
+      "inst_id": "CHIP-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 79,
+      "tags": [
+        "🌀 底部極致吸籌壓縮",
+        "💣 核爆級巨量 (7.0x)",
+        "🐳 持倉暴增 OI +7.7%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-30 00:41:11",
+      "current_price": 0.02044,
+      "entry": 0.02044,
+      "sl": 0.019046399999999998,
+      "sl_pct": 6.8180039138943345,
+      "tp1": 0.023506,
+      "tp2": 0.027594,
+      "tp3": 0.036792,
+      "leverage": 8,
+      "margin_usdt": 15.0,
+      "notional_usdt": 120.0,
+      "est_loss_sl": 8.3016046966732,
+      "est_profit_tp1": 17.88,
+      "est_profit_tp2": 41.88,
+      "est_jackpot_u": 65.88,
+      "rr_max": 4.4,
+      "breakdown": {
+        "吸籌壓縮": "30/30",
+        "量能核爆": "25/25 (7.0x)",
+        "異常增倉": "18/25 (1H:+7.0% / 3H:+7.7%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.02044,
+      "created_at": 1798562457.6393101,
+      "last_checked_ms": 1798562457639
     }
   },
   "last_heartbeat": 0,
@@ -389,7 +439,7 @@
   "daily_stats": {
     "date": "2026-12-30",
     "main_sent": 0,
-    "moon_sent": 0,
+    "moon_sent": 1,
     "wins": 1,
     "losses": 2,
     "net_pnl_u": -5.07
