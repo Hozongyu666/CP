@@ -88,7 +88,7 @@
       "realized_u": 5.4,
       "peak_price": 0.007389,
       "created_at": 1798382749.9940403,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -135,7 +135,7 @@
       "realized_u": 0.0,
       "peak_price": 0.07182,
       "created_at": 1798416656.834577,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "BARD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -182,7 +182,7 @@
       "realized_u": 0.0,
       "peak_price": 0.08852,
       "created_at": 1798464351.7741516,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "CRML/USDT:USDT": {
       "system": "MOONSHOT",
@@ -229,7 +229,7 @@
       "realized_u": 0.0,
       "peak_price": 4.1625,
       "created_at": 1798554952.434392,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "USAR/USDT:USDT": {
       "system": "MOONSHOT",
@@ -276,7 +276,7 @@
       "realized_u": 0.0,
       "peak_price": 7.455,
       "created_at": 1798554952.434392,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "BOME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -323,7 +323,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0004427,
       "created_at": 1798556145.8364563,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "CYPH/USDT:USDT": {
       "system": "MOONSHOT",
@@ -371,7 +371,7 @@
       "realized_u": 0.0,
       "peak_price": 15.7122,
       "created_at": 1798558266.4051561,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "CHIP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -418,7 +418,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02044,
       "created_at": 1798562457.6393101,
-      "last_checked_ms": 1798568700000
+      "last_checked_ms": 1798569000000
     },
     "BASED/USDT:USDT": {
       "system": "MOONSHOT",
@@ -465,7 +465,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06633,
       "created_at": 1798568754.4960256,
-      "last_checked_ms": 1798568754496
+      "last_checked_ms": 1798569000000
     }
   },
   "last_heartbeat": 0,
