@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_MEME/USDT:USDT": {
-      "last_ts": 1798538154.3049157
-    },
     "MOON_PENGU/USDT:USDT": {
       "last_ts": 1798547474.5422726
     },
@@ -33,6 +30,9 @@
     },
     "MOON_ZAMA/USDT:USDT": {
       "last_ts": 1798620944.0704901
+    },
+    "MOON_MAGIC/USDT:USDT": {
+      "last_ts": 1798624559.5414078
     }
   },
   "active_main": {},
@@ -82,7 +82,7 @@
       "realized_u": 5.4,
       "peak_price": 0.007389,
       "created_at": 1798382749.9940403,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "AXIS/USDT:USDT": {
       "system": "MOONSHOT",
@@ -129,7 +129,7 @@
       "realized_u": 5.4,
       "peak_price": 0.07182,
       "created_at": 1798416656.834577,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "BARD/USDT:USDT": {
       "system": "MOONSHOT",
@@ -176,7 +176,7 @@
       "realized_u": 6.75,
       "peak_price": 0.08852,
       "created_at": 1798464351.7741516,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "CRML/USDT:USDT": {
       "system": "MOONSHOT",
@@ -223,7 +223,7 @@
       "realized_u": 0.0,
       "peak_price": 4.1625,
       "created_at": 1798554952.434392,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "USAR/USDT:USDT": {
       "system": "MOONSHOT",
@@ -270,7 +270,7 @@
       "realized_u": 0.0,
       "peak_price": 7.455,
       "created_at": 1798554952.434392,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "BOME/USDT:USDT": {
       "system": "MOONSHOT",
@@ -317,7 +317,7 @@
       "realized_u": 0.0,
       "peak_price": 0.0004427,
       "created_at": 1798556145.8364563,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "CYPH/USDT:USDT": {
       "system": "MOONSHOT",
@@ -365,7 +365,7 @@
       "realized_u": 0.0,
       "peak_price": 15.7122,
       "created_at": 1798558266.4051561,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "CHIP/USDT:USDT": {
       "system": "MOONSHOT",
@@ -412,7 +412,7 @@
       "realized_u": 0.0,
       "peak_price": 0.02044,
       "created_at": 1798562457.6393101,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
     },
     "ZAMA/USDT:USDT": {
       "system": "MOONSHOT",
@@ -459,7 +459,54 @@
       "realized_u": 0.0,
       "peak_price": 0.03507,
       "created_at": 1798620944.0704901,
-      "last_checked_ms": 1798624200000
+      "last_checked_ms": 1798624500000
+    },
+    "MAGIC/USDT:USDT": {
+      "system": "MOONSHOT",
+      "symbol": "MAGIC/USDT:USDT",
+      "inst_id": "MAGIC-USDT-SWAP",
+      "timeframe": "1h暴漲起爆",
+      "side": "LONG",
+      "matched_tfs": [
+        "1h"
+      ],
+      "score": 76,
+      "tags": [
+        "🚀 強勢箱體突破",
+        "💣 核爆級巨量 (8.1x)",
+        "🐋 主力狂開倉 OI +13.2%"
+      ],
+      "history_note": "",
+      "signal_time_tw": "2026-12-30 17:56:11",
+      "current_price": 0.08019,
+      "entry": 0.08019,
+      "sl": 0.07675103999999999,
+      "sl_pct": 4.288514777403672,
+      "tp1": 0.0922185,
+      "tp2": 0.1082565,
+      "tp3": 0.144342,
+      "leverage": 10,
+      "margin_usdt": 15.0,
+      "notional_usdt": 150.0,
+      "est_loss_sl": 6.582772166105508,
+      "est_profit_tp1": 22.35,
+      "est_profit_tp2": 52.35,
+      "est_jackpot_u": 82.35,
+      "rr_max": 5.5,
+      "breakdown": {
+        "吸籌壓縮": "20/30",
+        "量能核爆": "25/25 (8.1x)",
+        "異常增倉": "25/25 (1H:+7.1% / 3H:+13.2%)",
+        "軋空燃料": "6/20 (費率:+0.0050%)"
+      },
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "rem_ratio": 1.0,
+      "realized_u": 0.0,
+      "peak_price": 0.08019,
+      "created_at": 1798624559.5414078,
+      "last_checked_ms": 1798624559541
     }
   },
   "last_heartbeat": 0,
@@ -477,7 +524,7 @@
   "daily_stats": {
     "date": "2026-12-30",
     "main_sent": 0,
-    "moon_sent": 7,
+    "moon_sent": 8,
     "wins": 3,
     "losses": 5,
     "net_pnl_u": -14.45
