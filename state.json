@@ -91,7 +91,7 @@
       "realized_u": 5.4,
       "peak_price": 0.03507,
       "created_at": 1798620944.0704901,
-      "last_checked_ms": 1798846800000
+      "last_checked_ms": 1798847100000
     },
     "BB/USDT:USDT": {
       "system": "MOONSHOT",
@@ -138,7 +138,7 @@
       "realized_u": 0.0,
       "peak_price": 13.993,
       "created_at": 1798641663.2561111,
-      "last_checked_ms": 1798846800000
+      "last_checked_ms": 1798847100000
     },
     "TURBO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -185,7 +185,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0004922,
       "created_at": 1798692353.0921926,
-      "last_checked_ms": 1798846800000
+      "last_checked_ms": 1798847100000
     },
     "POPCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -232,7 +232,7 @@
       "realized_u": 6.75,
       "peak_price": 0.0275,
       "created_at": 1798800050.631444,
-      "last_checked_ms": 1798846800000
+      "last_checked_ms": 1798847100000
     },
     "FARTCOIN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -279,7 +279,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06826,
       "created_at": 1798804252.2770078,
-      "last_checked_ms": 1798846800000
+      "last_checked_ms": 1798847100000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -326,7 +326,7 @@
       "realized_u": 0.0,
       "peak_price": 94.55,
       "created_at": 1798846854.9384983,
-      "last_checked_ms": 1798846854938
+      "last_checked_ms": 1798847100000
     }
   },
   "last_heartbeat": 0,
