@@ -1,9 +1,6 @@
 {
   "version": 6,
   "coin_history": {
-    "MOON_BICO/USDT:USDT": {
-      "last_ts": 1798781765.164828
-    },
     "MOON_BIGTIME/USDT:USDT": {
       "last_ts": 1798783542.181231
     },
@@ -88,7 +85,7 @@
       "realized_u": 0.0,
       "peak_price": 13.993,
       "created_at": 1798641663.2561111,
-      "last_checked_ms": 1798868100000
+      "last_checked_ms": 1798868400000
     },
     "TURBO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -135,7 +132,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0004922,
       "created_at": 1798692353.0921926,
-      "last_checked_ms": 1798868100000
+      "last_checked_ms": 1798868400000
     },
     "POPCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -182,7 +179,7 @@
       "realized_u": 6.75,
       "peak_price": 0.0275,
       "created_at": 1798800050.631444,
-      "last_checked_ms": 1798868100000
+      "last_checked_ms": 1798868400000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -229,7 +226,7 @@
       "realized_u": 0.0,
       "peak_price": 94.55,
       "created_at": 1798846854.9384983,
-      "last_checked_ms": 1798868100000
+      "last_checked_ms": 1798868400000
     },
     "AVNT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -277,7 +274,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04425,
       "created_at": 1798854943.1831696,
-      "last_checked_ms": 1798868100000
+      "last_checked_ms": 1798868400000
     }
   },
   "last_heartbeat": 0,
