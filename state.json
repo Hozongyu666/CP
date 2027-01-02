@@ -43,53 +43,6 @@
   },
   "active_main": {},
   "active_moon": {
-    "ZAMA/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "ZAMA/USDT:USDT",
-      "inst_id": "ZAMA-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 76,
-      "tags": [
-        "🚀 強勢箱體突破",
-        "💣 核爆級巨量 (6.9x)",
-        "🐋 主力狂開倉 OI +30.5%"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2026-12-30 16:55:54",
-      "current_price": 0.03507,
-      "entry": 0.03507,
-      "sl": 0.035245349999999995,
-      "sl_pct": 6.089535215283703,
-      "tp1": 0.04033049999999999,
-      "tp2": 0.0473445,
-      "tp3": 0.063126,
-      "leverage": 8,
-      "margin_usdt": 15.0,
-      "notional_usdt": 120.0,
-      "est_loss_sl": 7.427442258340443,
-      "est_profit_tp1": 17.88,
-      "est_profit_tp2": 41.88,
-      "est_jackpot_u": 65.88,
-      "rr_max": 4.4,
-      "breakdown": {
-        "吸籌壓縮": "20/30",
-        "量能核爆": "25/25 (6.9x)",
-        "異常增倉": "25/25 (1H:+28.6% / 3H:+30.5%)",
-        "軋空燃料": "6/20 (費率:+0.0050%)"
-      },
-      "tp1_hit": true,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 0.7,
-      "realized_u": 5.4,
-      "peak_price": 0.03507,
-      "created_at": 1798620944.0704901,
-      "last_checked_ms": 1798863300000
-    },
     "BB/USDT:USDT": {
       "system": "MOONSHOT",
       "symbol": "BB/USDT:USDT",
@@ -135,7 +88,7 @@
       "realized_u": 0.0,
       "peak_price": 13.993,
       "created_at": 1798641663.2561111,
-      "last_checked_ms": 1798863300000
+      "last_checked_ms": 1798863600000
     },
     "TURBO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -182,7 +135,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0004922,
       "created_at": 1798692353.0921926,
-      "last_checked_ms": 1798863300000
+      "last_checked_ms": 1798863600000
     },
     "POPCAT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -229,7 +182,7 @@
       "realized_u": 6.75,
       "peak_price": 0.0275,
       "created_at": 1798800050.631444,
-      "last_checked_ms": 1798863300000
+      "last_checked_ms": 1798863600000
     },
     "FARTCOIN/USDT:USDT": {
       "system": "MOONSHOT",
@@ -276,7 +229,7 @@
       "realized_u": 0.0,
       "peak_price": 0.06826,
       "created_at": 1798804252.2770078,
-      "last_checked_ms": 1798863300000
+      "last_checked_ms": 1798863600000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -323,7 +276,7 @@
       "realized_u": 0.0,
       "peak_price": 94.55,
       "created_at": 1798846854.9384983,
-      "last_checked_ms": 1798863300000
+      "last_checked_ms": 1798863600000
     },
     "AVNT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -371,7 +324,7 @@
       "realized_u": 0.0,
       "peak_price": 0.04425,
       "created_at": 1798854943.1831696,
-      "last_checked_ms": 1798863300000
+      "last_checked_ms": 1798863600000
     }
   },
   "last_heartbeat": 0,
@@ -382,16 +335,16 @@
     "net_pnl_u": -17.97
   },
   "stats_moon": {
-    "wins": 69,
+    "wins": 70,
     "losses": 235,
-    "net_pnl_u": -736.87
+    "net_pnl_u": -731.17
   },
   "daily_stats": {
     "date": "2027-01-02",
     "main_sent": 0,
     "moon_sent": 5,
-    "wins": 0,
+    "wins": 1,
     "losses": 8,
-    "net_pnl_u": -56.48
+    "net_pnl_u": -50.78
   }
 }
