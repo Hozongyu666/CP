@@ -85,7 +85,7 @@
       "realized_u": 0.0,
       "peak_price": 13.993,
       "created_at": 1798641663.2561111,
-      "last_checked_ms": 1798884900000
+      "last_checked_ms": 1798885200000
     },
     "TURBO/USDT:USDT": {
       "system": "MOONSHOT",
@@ -132,54 +132,7 @@
       "realized_u": 5.4,
       "peak_price": 0.0004922,
       "created_at": 1798692353.0921926,
-      "last_checked_ms": 1798884900000
-    },
-    "POPCAT/USDT:USDT": {
-      "system": "MOONSHOT",
-      "symbol": "POPCAT/USDT:USDT",
-      "inst_id": "POPCAT-USDT-SWAP",
-      "timeframe": "1h暴漲起爆",
-      "side": "LONG",
-      "matched_tfs": [
-        "1h"
-      ],
-      "score": 74,
-      "tags": [
-        "🌀 底部極致吸籌壓縮",
-        "🔥 異常爆量 (3.6x)",
-        "🐳 持倉暴增 OI +9.6%"
-      ],
-      "history_note": "",
-      "signal_time_tw": "2027-01-01 18:41:02",
-      "current_price": 0.0275,
-      "entry": 0.0275,
-      "sl": 0.0276375,
-      "sl_pct": 4.827223806796341,
-      "tp1": 0.031625,
-      "tp2": 0.037125000000000005,
-      "tp3": 0.0495,
-      "leverage": 10,
-      "margin_usdt": 15.0,
-      "notional_usdt": 150.0,
-      "est_loss_sl": 7.390835710194511,
-      "est_profit_tp1": 22.35,
-      "est_profit_tp2": 52.35,
-      "est_jackpot_u": 82.35,
-      "rr_max": 5.5,
-      "breakdown": {
-        "吸籌壓縮": "30/30",
-        "量能核爆": "20/25 (3.6x)",
-        "異常增倉": "18/25 (1H:+4.5% / 3H:+9.6%)",
-        "軋空燃料": "6/20 (費率:+0.0050%)"
-      },
-      "tp1_hit": true,
-      "tp2_hit": false,
-      "tp3_hit": false,
-      "rem_ratio": 0.7,
-      "realized_u": 6.75,
-      "peak_price": 0.0275,
-      "created_at": 1798800050.631444,
-      "last_checked_ms": 1798884900000
+      "last_checked_ms": 1798885200000
     },
     "BZ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -226,7 +179,7 @@
       "realized_u": 0.0,
       "peak_price": 94.55,
       "created_at": 1798846854.9384983,
-      "last_checked_ms": 1798884900000
+      "last_checked_ms": 1798885200000
     },
     "AVNT/USDT:USDT": {
       "system": "MOONSHOT",
@@ -274,7 +227,7 @@
       "realized_u": 5.4,
       "peak_price": 0.04425,
       "created_at": 1798854943.1831696,
-      "last_checked_ms": 1798884900000
+      "last_checked_ms": 1798885200000
     },
     "ENJ/USDT:USDT": {
       "system": "MOONSHOT",
@@ -322,7 +275,7 @@
       "realized_u": 0.0,
       "peak_price": 0.01932,
       "created_at": 1798881649.0136805,
-      "last_checked_ms": 1798884900000
+      "last_checked_ms": 1798885200000
     }
   },
   "last_heartbeat": 0,
@@ -333,16 +286,16 @@
     "net_pnl_u": -17.97
   },
   "stats_moon": {
-    "wins": 70,
+    "wins": 71,
     "losses": 237,
-    "net_pnl_u": -745.1
+    "net_pnl_u": -737.98
   },
   "daily_stats": {
     "date": "2027-01-02",
     "main_sent": 0,
     "moon_sent": 7,
-    "wins": 1,
+    "wins": 2,
     "losses": 10,
-    "net_pnl_u": -64.71
+    "net_pnl_u": -57.59
   }
 }
